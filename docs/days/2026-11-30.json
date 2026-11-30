@@ -1,0 +1,110 @@
+{
+  "date": "2026-11-30",
+  "label": "Monday, November 30, 2026",
+  "items": [
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "Arsenal claw back twice to draw City 2-2 — and VAR has the last word",
+      "body": "The top-of-the-table showdown delivered: Erling Haaland and Enzo Fernández both put Manchester City ahead at the Emirates, and both times Arsenal answered, through Kai Havertz and a late Jurriën Timber header to make it 2-2. City were then denied a dramatic stoppage-time penalty by VAR. Arsenal didn't win, but the point keeps them six clear at the top.",
+      "say": "That Arsenal-City game ended 2-2 — Arsenal came from behind twice and then City got denied a last-minute penalty by VAR. Arsenal are still sitting six points clear at the top. You follow the Premier League at all?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Arsenal 2-2 Man City — highlights (Arsenal)", "url": "https://www.youtube.com/watch?v=XDmHFmGl5zI" },
+        { "kind": "web", "text": "Match report (ESPN)", "url": "https://www.espn.com/soccer/report/_/gameId/401878753" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Week 12",
+      "headline": "The 49ers just keep winning — Niners edge the Seahawks to hit 10-1",
+      "body": "San Francisco held off Seattle 20-17 at Levi's Stadium on Sunday to improve to a sparkling 10-1, the best record in the NFC. The NFC West rivalry came down to the wire, but the Niners found a way again — they're quietly stacking up one of the best seasons in football.",
+      "say": "The 49ers beat the Seahawks on Sunday and they're 10-1 now — best record in the NFC. They just keep finding ways to win the close ones. You getting back into the football groove after the Thanksgiving binge?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "49ers vs. Seahawks — highlights (San Francisco 49ers)", "url": "https://www.youtube.com/watch?v=zMxnYAoaH4w" },
+        { "kind": "web", "text": "Week 12 scores (NFL.com)", "url": "https://www.nfl.com/scores/" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Sunday",
+      "headline": "Scottie Barnes drops 41 as the Raptors take down Jokić's Nuggets",
+      "body": "Toronto's Scottie Barnes had the game of his life on Sunday — 41 points and 10 rebounds — to lead the Raptors past the Denver Nuggets 118-105. Nikola Jokić and the Nuggets had no answer for him, and Immanuel Quickley chipped in 14 assists in a genuine statement win for Toronto.",
+      "say": "Scottie Barnes went for 41 last night and the Raptors knocked off Jokić's Nuggets — big night for Toronto. The young guys around the league are so fun to watch this year. You keeping up with the NBA?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Raptors vs. Nuggets — highlights (TSN)", "url": "https://www.youtube.com/watch?v=M67yuIDY8bw" },
+        { "kind": "web", "text": "Scores & leaders (Land of Basketball)", "url": "https://www.landofbasketball.com/nba_daily_summary/20261129.htm" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Saturday",
+      "headline": "Hellebuyck beats his old team — Devils edge the Jets 2-1",
+      "body": "A storybook night in Newark: goalie Connor Hellebuyck, traded from Winnipeg to New Jersey, faced his old Jets for the first time and stonewalled them with 30 saves in a 2-1 Devils win. Jack Hughes and Arseny Gritsyuk scored for New Jersey, which has now won four straight. Hellebuyck is a ridiculous 10-1 since the trade.",
+      "say": "A goalie named Hellebuyck got traded from Winnipeg to New Jersey, then beat his old team for the first time this weekend — 30 saves. Always fun when a guy sticks it to his former team. You follow any hockey?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Jets vs. Devils — highlights (NHL)", "url": "https://www.youtube.com/watch?v=qze-MFeQG7M" },
+        { "kind": "web", "text": "Game recap (NHL.com)", "url": "https://www.nhl.com/gamecenter/wpg-vs-njd/2026/11/28/2026020418" }
+      ]
+    },
+    {
+      "cat": "esports",
+      "emoji": "🔫",
+      "tag": "Esports · CS2 Major",
+      "headline": "The CS2 Major gets serious — teams are locking up playoff spots in Singapore",
+      "body": "The PGL Major Singapore has hit the business end: Stage 2 is sorting out who makes the playoffs, and the first tickets are punched. G2 cruised through unbeaten, with Astralis and Ninjas in Pyjamas also booking their spots. The playoff stage tips off Wednesday, building toward the December 13 grand final.",
+      "say": "That big Counter-Strike Major in Singapore is down to the wire — teams are locking up playoff spots and G2 went through without losing a game. Playoffs start this week. You play any CS, or watch the pro scene?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "G2 vs. The One — Stage 2 highlights (PGL)", "url": "https://www.youtube.com/watch?v=u-XwgJmJQi8" },
+        { "kind": "web", "text": "Stage 2 bracket & results (Liquipedia)", "url": "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_2" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "💍",
+      "tag": "Culture · TV",
+      "headline": "A brand-new 'Pride and Prejudice' is coming to Netflix this week",
+      "body": "Cozy-season catnip: Netflix's lavish new 'Pride and Prejudice' lands this week, with Emma Corrin as Elizabeth Bennet and Jack Lowden as Mr. Darcy, plus Olivia Colman as Mrs. Bennet. Written by 'Everything I Know About Love' author Dolly Alderton, it's the big swing at Jane Austen everyone's been buzzing about.",
+      "say": "There's a whole new Pride and Prejudice coming to Netflix this week — Emma Corrin and Jack Lowden as Elizabeth and Darcy, Olivia Colman in it too. Perfect dark-outside, blanket-on-the-couch kind of watch. You into the period-drama stuff?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Pride and Prejudice — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=KuRYRhP6kag" },
+        { "kind": "web", "text": "Cast, photos & release date (Netflix Tudum)", "url": "https://www.netflix.com/tudum/articles/pride-and-prejudice-cast-photos-release-date-news" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎚️",
+      "tag": "Culture · Music",
+      "headline": "Peter Gabriel's 'o\\i' is finally here — a whole album, one full moon at a time",
+      "body": "One for the music heads: Peter Gabriel spent all of 2026 releasing his new album 'o\\i' a single at a time, timed to each full moon — and now the whole thing is out. It's the long-awaited follow-up to 2023's 'i/o,' and even decades on, the 'Sledgehammer' and 'In Your Eyes' legend still sounds like nobody else.",
+      "say": "Peter Gabriel put out a new album — he released it one song per full moon all year, which is such a cool idea. If you grew up on 'In Your Eyes' or 'Sledgehammer,' it's worth a listen. You a Peter Gabriel guy?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt",  "text": "Peter Gabriel — Been Undone (Peter Gabriel)", "url": "https://www.youtube.com/watch?v=gb-sOCk6BP4" },
+        { "kind": "web", "text": "Inside the full-moon album rollout (Rolling Stone)", "url": "https://www.rollingstone.com/music/music-news/peter-gabriel-lp-o-i-full-moon-1235493412/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🕵️",
+      "tag": "Culture · TV",
+      "headline": "Need a thriller to binge? 'Trinity' drops on Netflix this week",
+      "body": "If period romance isn't your speed, here's the other side of the Netflix coin: 'Trinity,' a twisty new political conspiracy thriller from Jed Mercurio — the brain behind 'Line of Duty' and 'Bodyguard.' A naval officer gets pulled into a global cover-up across seven tense episodes. Right in the edge-of-your-seat wheelhouse.",
+      "say": "There's a new thriller hitting Netflix this week called Trinity, from the guy who made Line of Duty and Bodyguard. If you like those tense, who-can-you-trust shows, it looks like a good one. You got a show you're bingeing right now?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Trinity — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=oMeVvhr7GZw" },
+        { "kind": "web", "text": "What's new on Netflix this week", "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-november-30-to-december-6-2026/" }
+      ]
+    }
+  ]
+}
