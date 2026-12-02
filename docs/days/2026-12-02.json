@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-02",
+  "label": "Wednesday, December 2, 2026",
+  "items": [
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "Midweek Premier League is back — Arsenal out front, Man United scuffling",
+      "body": "No need to wait for the weekend — there's a full midweek round of Premier League games tonight and tomorrow. Arsenal sit clear at the top and will try to stretch their lead, while Manchester United keep trying to dig out of a rough season near the bottom. Easy, low-stakes viewing to throw on with a coffee stateside.",
+      "say": "There's a whole midweek round of Premier League games on right now — Arsenal are running away at the top and United are having a season to forget. Those weekday games are a fun little bonus. You keep up with the Premier League at all?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Fixtures & tables (Premier League)", "url": "https://www.premierleague.com/fixtures" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Thursday Night",
+      "headline": "Mahomes vs. Stafford on Thursday — Chiefs head to the Rams",
+      "body": "Thursday Night Football has a real marquee one: Patrick Mahomes and the Chiefs roll into SoFi Stadium to face Matthew Stafford and the Rams. Two of the league's most watchable quarterbacks under the lights in L.A. — exactly the kind of game you clear the schedule for.",
+      "say": "Thursday night it's Mahomes and the Chiefs at the Rams out in L.A. — Mahomes against Stafford is a fun quarterback matchup. You been watching much football this year, or are you more of a weekend-only guy?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "This week's schedule (ESPN)", "url": "https://www.espn.com/nfl/schedule" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Tuesday",
+      "headline": "Pascal Siakam pours in a career-high 38 as the Pacers crush the Cavs",
+      "body": "On the night Tyrese Haliburton returned to the Pacers' lineup, it was Pascal Siakam who stole the show — a career-high 38 points in a 124-107 blowout of the Cavaliers in Cleveland. When Siakam is cooking from everywhere like that, Indiana is a tough watch for anybody.",
+      "say": "Pascal Siakam dropped a career-high 38 last night and the Pacers blew out the Cavs — and it was the same night Haliburton came back for them. Indiana's been fun to watch. You following the NBA this season?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Siakam's career-high 38 vs. Cavs (NBA)", "url": "https://www.youtube.com/watch?v=JDHl4yhLhg4" },
+        { "kind": "web", "text": "Scores & leaders (Land of Basketball)", "url": "https://www.landofbasketball.com/nba_daily_summary/20261201.htm" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Tuesday",
+      "headline": "Avalanche light up the Bruins 6-3 in Boston",
+      "body": "Colorado brought the firepower to Boston, piling up six goals in a 6-3 win over the Bruins on Tuesday night. The Avs have one of the deepest, most dangerous lineups in hockey, and nights like this are why they're always in the conversation.",
+      "say": "The Avalanche went into Boston and put up six goals on the Bruins last night — Colorado's just loaded with firepower. You follow any hockey, or is it not really your thing?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Avalanche vs. Bruins highlights (NHL)", "url": "https://www.youtube.com/watch?v=wGPsAKrJp1g" },
+        { "kind": "web", "text": "Scores for Dec. 1 (ESPN)", "url": "https://www.espn.com/nhl/scoreboard/_/date/20261201" }
+      ]
+    },
+    {
+      "cat": "esports",
+      "emoji": "🎮",
+      "tag": "Esports · CS2 Major",
+      "headline": "The CS2 Major gets to the pointy end — decisive stage underway in Singapore",
+      "body": "Counter-Strike's biggest event of the year is in its make-or-break stretch: the final Swiss stage runs this week in Singapore, with just eight teams punching tickets to next week's playoffs (the grand final lands Dec. 13). Every best-of-three now is win-or-go-home territory for some of the sport's best.",
+      "say": "The big Counter-Strike Major is in Singapore right now and it's getting to the do-or-die part — teams are scrapping for the last playoff spots this week. The crowds at these things are unreal. You ever watch any esports?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Bracket & schedule (HLTV)", "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🕵️",
+      "tag": "Culture · TV",
+      "headline": "The 'Only Murders' gang crosses the pond — 'Only Murders in London' hits Dec. 8",
+      "body": "Steve Martin, Martin Short and Selena Gomez are back, and this time the podcasting trio takes the mystery to London. Season 6 — rebranded 'Only Murders in London' — premieres Monday, Dec. 8 on Hulu, stacked with British guest stars. The trailer leans into all the fish-out-of-water fun you'd hope for.",
+      "say": "The new season of Only Murders in the Building drops next week and they've shipped the whole gang off to London. That show is such a cozy, easy watch. You ever get into it?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Only Murders in London — Official Trailer (Hulu)", "url": "https://www.youtube.com/watch?v=Pqb80zv19V4" },
+        { "kind": "web", "text": "Premiere details (TVLine)", "url": "https://www.tvline.com/2319118/only-murders-in-the-building-season-6-trailer-london-cast-hulu/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎻",
+      "tag": "Culture · Film",
+      "headline": "Pedro Pascal trades blasters for a cello in 'Behemoth!' — out Friday",
+      "body": "'Andor' creator Tony Gilroy's first feature in over a decade lands this Friday (Dec. 4): 'Behemoth!' stars Pedro Pascal as a world-famous cellist coming home to L.A. after 20 years on the road, with Olivia Wilde and Will Arnett alongside. A moody, grown-up drama that's been getting serious buzz.",
+      "say": "There's a new Pedro Pascal movie out Friday where he plays a famous cellist — it's from the guy who made Andor, his first film in like 14 years. Looks like a proper grown-up drama. You a Pedro Pascal fan?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "BEHEMOTH! — Official Trailer (Searchlight Pictures)", "url": "https://www.youtube.com/watch?v=I6tMFYT9s7E" },
+        { "kind": "web", "text": "Trailer & details (Rolling Stone)", "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/behemoth-trailer-pedro-pascal-tony-gilroy-tortured-cellist-1235593431/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎬",
+      "tag": "Culture · Box Office",
+      "headline": "The Fockers are back — Ariana Grande joins the family in 'Focker In-Law'",
+      "body": "The 'Meet the Parents' crew is back on the big screen: 'Focker In-Law' brings Ben Stiller and Robert De Niro together again, with Ariana Grande jumping in as the new in-law trying to survive De Niro's famous circle of trust. It opened over Thanksgiving and landed at No. 2 for the weekend — comfort-food comedy that's pulling the whole family out to theaters.",
+      "say": "Did you see there's a new Meet the Parents movie? Stiller and De Niro are back, and Ariana Grande's in it now as the one getting grilled by De Niro. Those movies are such a nostalgia hit. You a fan of the originals?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Focker In-Law — Official Trailer (Universal Pictures)", "url": "https://www.youtube.com/watch?v=vyISuWUWcFs" },
+        { "kind": "web", "text": "Weekend box office (Box Office Mojo)", "url": "https://www.boxofficemojo.com/weekend/2026W48/" }
+      ]
+    }
+  ]
+}
