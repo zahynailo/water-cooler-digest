@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-03",
+  "label": "Thursday, December 3, 2026",
+  "items": [
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Wednesday",
+      "headline": "Luka goes nuclear — 45-point triple-double as the Lakers win in New Orleans",
+      "body": "Luka Dončić put on a show on Wednesday night: 45 points, 12 rebounds and 11 assists (with five steals for good measure) to carry the Lakers to a 129-123 road win over the Pelicans. LeBron chipped in and called it pure 'Luka magic.' When he's cooking like that, it's appointment viewing.",
+      "say": "Luka Dončić dropped a 45-point triple-double last night and the Lakers won in New Orleans — the guy is just impossible to guard when he gets going. You keeping up with the NBA this year?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Luka's 45-point triple-double vs. Pelicans (NBA)", "url": "https://www.youtube.com/watch?v=aJcbxdJnzf0" },
+        { "kind": "web", "text": "Scores & leaders (Land of Basketball)", "url": "https://www.landofbasketball.com/nba_daily_summary/20261202.htm" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "Arsenal held at Brentford — and Man United slip up again at Newcastle",
+      "body": "A full midweek round in England and the leaders stumbled: Arsenal could only manage a 1-1 draw at Brentford, Eberechi Eze's goal not enough for all three points. They're still out in front, but the chasers got a sniff. Manchester United's rough season rolled on too, losing 2-1 at Newcastle, while Man City handled Leeds 2-0.",
+      "say": "League-leading Arsenal got held to a draw at Brentford in midweek, and Man United lost again — this time at Newcastle. Those weekday games are a fun little bonus. You follow the Premier League at all?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Results & table (Premier League)", "url": "https://www.premierleague.com/results" }
+      ]
+    },
+    {
+      "cat": "f1",
+      "emoji": "🏁",
+      "tag": "F1 · Season Finale",
+      "headline": "F1's final checkered flag of the year — Antonelli's victory lap in Abu Dhabi on Saturday",
+      "body": "The 2026 Formula 1 season signs off this Saturday at Yas Marina, and it's a coronation: young Mercedes driver Kimi Antonelli already wrapped up his first world title a few weeks back, so Abu Dhabi is his celebration cruise. There's still a juicy scrap for third — George Russell, Lewis Hamilton and Lando Norris are separated by a handful of points.",
+      "say": "F1 wraps up its season in Abu Dhabi on Saturday — the kid at Mercedes, Antonelli, already locked up his first title, so it's basically his victory lap. Hamilton, Russell and Norris are all fighting for third, too. You ever watch any Formula 1?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Abu Dhabi GP schedule & standings (Formula 1)", "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🏈",
+      "tag": "College Football · Championship Saturday",
+      "headline": "Championship Saturday is loaded — Georgia and Texas settle the SEC",
+      "body": "The last big day before the 12-team Playoff bracket gets revealed Sunday. The headliner: No. 1 Georgia vs. Texas for the SEC crown in Atlanta — reportedly the last time these two meet in the title game before the format changes. Add the Big Ten title in Indianapolis and the ACC in the mix, and every result swings seeding and byes.",
+      "say": "It's conference championship Saturday in college football — Georgia and Texas for the SEC title is the big one, and they set the Playoff bracket on Sunday. So much on the line. You been following the college game this year?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Championship games schedule & matchups (FBSchedules)", "url": "https://fbschedules.com/college-football-conference-championship-games-2026-schedule-matchups-set/" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Wednesday",
+      "headline": "Goals galore in Utah — the Mammoth outlast the Jets 6-5 in a shootout",
+      "body": "A wild one out West: Utah and Winnipeg traded punches all night before the Mammoth edged the Jets 6-5 in a shootout. It capped a night of nail-biters — Tampa Bay sneaked past Montreal 2-1 and Pittsburgh held off St. Louis 3-2 — but the Utah shootout thriller was the one to catch.",
+      "say": "Utah's hockey team, the Mammoth, won a 6-5 shootout over the Jets last night — a proper back-and-forth track meet. Those high-scoring ones are the most fun to watch. You follow any hockey?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Scores & recaps (NHL.com)", "url": "https://www.nhl.com/scores/2026-12-02" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎧",
+      "tag": "Culture · Music",
+      "headline": "Spotify Wrapped is out — and Bad Bunny is No. 1 yet again",
+      "body": "The internet's favorite annual data dump landed: Spotify Wrapped 2026 is live, so everyone's busy sharing (and hiding) their most-played songs. Up top again is Bad Bunny, named the global top artist for a record fifth time — nobody else is even close to that streak.",
+      "say": "Spotify Wrapped dropped — the thing that exposes your most-embarrassing on-repeat song of the year. Bad Bunny's number one again, apparently for a record fifth time. Have you checked yours yet? What's your number one?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt",  "text": "Bad Bunny — NUEVAYoL (official video)", "url": "https://www.youtube.com/watch?v=KU5V5WZVcVE" },
+        { "kind": "web", "text": "Wrapped 2026 top lists (Spotify Newsroom)", "url": "https://newsroom.spotify.com/tag/wrapped-top-lists" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🦸",
+      "tag": "Culture · Film",
+      "headline": "The 'Avengers: Doomsday' final trailer is here — Marvel's mega-crossover hits Dec. 18",
+      "body": "Marvel dropped the final trailer for 'Avengers: Doomsday,' and it's the kitchen-sink crossover fans have been waiting on — Robert Downey Jr. back (now as the villain, Doctor Doom), the X-Men and Avengers colliding, and an emotional Steve Rogers beat. It lands in theaters Dec. 18, the same weekend as 'Dune: Part Three.' December's going to be a battle at the movies.",
+      "say": "Did you see the final Avengers: Doomsday trailer? Robert Downey Jr.'s back, but this time he's the bad guy, Doctor Doom — it opens the same weekend as the new Dune. Going to be a wild movie month. You still keep up with the Marvel stuff?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Avengers: Doomsday — Final Trailer (Marvel)", "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8" },
+        { "kind": "web", "text": "Final trailer & details (ABC7 NY)", "url": "https://abc7ny.com/story/avengers-doomsday-final-trailer-released/20070074/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🐒",
+      "tag": "Culture · TV",
+      "headline": "'Bad Monkey' is back — Vince Vaughn returns for Season 2",
+      "body": "Apple TV's breezy, sun-soaked crime comedy 'Bad Monkey' kicked off Season 2 this week, with Vince Vaughn back as fired-cop-turned-restaurant-inspector Andrew Yancy. This time he's tangling with a crime boss played by John Malkovich, and new episodes drop weekly. Easy, funny, Florida-noir comfort watching.",
+      "say": "The new season of Bad Monkey is out — Vince Vaughn's back as that wisecracking Florida detective, and now John Malkovich is the villain. It's such a fun, easygoing watch. You ever get into the first season?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Bad Monkey — Season 2 Official Trailer (Apple TV)", "url": "https://www.youtube.com/watch?v=9ZiePpwIlAE" },
+        { "kind": "web", "text": "Season 2 trailer & details (TVLine)", "url": "https://www.tvline.com/2307468/bad-monkey-season-2-trailer-apple-tv-vince-vaughn" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎄",
+      "tag": "Culture · Holidays",
+      "headline": "And just like that, it's the holidays — the Rockefeller Center tree is lit",
+      "body": "New York flipped the switch Wednesday night: the Rockefeller Center Christmas tree is officially aglow, capping NBC's annual 'Christmas in Rockefeller Center' special. Cynthia Erivo hosted and performed, with Kelly Clarkson and Alanis Morissette among the night's acts. Unofficial-official start of the holiday season.",
+      "say": "They lit the Rockefeller Center tree last night — feels like the real start of the holidays once that thing's glowing. Cynthia Erivo and Kelly Clarkson performed. You a go-see-the-tree person, or strictly watch-it-from-the-couch?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Tree lighting: performers & how to watch (NBC New York)", "url": "https://www.nbcnewyork.com/holidays/rock-center-tree-lighting-2026-how-to-watch-livestream-timing-tickets-performers/6577361/" }
+      ]
+    }
+  ]
+}
