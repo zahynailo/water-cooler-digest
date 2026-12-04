@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-04",
+  "label": "Friday, December 4, 2026",
+  "items": [
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Thursday Night",
+      "headline": "Chiefs grind out a 17-10 win over the Rams on Thursday night",
+      "body": "In a low-scoring slugfest at SoFi Stadium, Kansas City beat the Rams 17-10 to move to 9-3. Patrick Mahomes threw for 315 yards (with a couple of picks), but it was running back Kenneth Walker III doing the heavy lifting with 100 total yards and the go-ahead score. Not a shootout, but a statement win heading into December.",
+      "say": "The Chiefs beat the Rams 17-10 last night — more of a grind than a shootout, but Kansas City's rolling again at 9-3. You catch any of the Thursday night game, or are you a weekend-only football guy?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Week 13 scores (NFL.com)", "url": "https://www.nfl.com/scores/" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Champions League",
+      "headline": "Champions League is back next week — and it's loaded",
+      "body": "The league phase returns Tuesday and Wednesday with a couple of genuine heavyweight nights: Barcelona host Manchester City on Tuesday (Pep Guardiola back at the Camp Nou against his old club), and Arsenal welcome Real Madrid on Wednesday. Two of the biggest fixtures you'll see all season, and perfect late-morning viewing stateside.",
+      "say": "The Champions League is back next week and the matchups are nuts — Barcelona-Man City on Tuesday and Arsenal-Real Madrid on Wednesday. Those midweek European nights are the best. You ever watch any of the Champions League?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Matchday 6 fixtures (UEFA)", "url": "https://www.uefa.com/uefachampionsleague/fixtures-results/" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Wednesday",
+      "headline": "Giannis goes for 29 and 13 as the Heat edge the Wizards",
+      "body": "Miami needed a late push and Giannis Antetokounmpo delivered, pouring in a game-high 29 points with 13 rebounds to lift the Heat past Washington 125-121. Wizards rookie AJ Dybantsa and Kyshawn George (28 points) kept it close, but the Greek Freak was simply too much down the stretch. He's looked right at home in Miami this year.",
+      "say": "Giannis dropped 29 and 13 last night and the Heat held off the Wizards — he's been so fun to watch in a Miami jersey this season. You keeping up with the NBA at all this year?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "web", "text": "Heat-Wizards full game highlights (NBA.com)", "url": "https://www.nba.com/watch/video/full-game-highlights-washington-wizards-miami-heat-3" },
+        { "kind": "web", "text": "Scores & leaders (Land of Basketball)", "url": "https://www.landofbasketball.com/nba_daily_summary/20261203.htm" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Wednesday",
+      "headline": "The Rangers hang TEN on the Sharks at the Garden",
+      "body": "Talk about a response — a few nights after getting shut out at home, the Rangers absolutely erupted, pasting the San Jose Sharks 10-3 at Madison Square Garden. Double digits in a single game is a rarity in modern hockey, and the Garden crowd got to count goals all night. One of those box scores you do a double take at.",
+      "say": "The Rangers scored ten goals last night — TEN — in a 10-3 win over the Sharks. You almost never see double digits in hockey anymore. You follow any hockey, or is it not really your thing?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "web", "text": "Sharks at Rangers recap (NHL.com)", "url": "https://nhl.com/video/topic/game-recaps/sjs-at-nyr-recap-6364731455112" },
+        { "kind": "web", "text": "Scores for Dec. 3 (NHL.com)", "url": "https://www.nhl.com/scores/2026-12-03" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏆",
+      "tag": "NBA · Cup",
+      "headline": "The NBA Cup knockout rounds tip off — and the final leaves Vegas",
+      "body": "The in-season tournament hits single-elimination mode this weekend, with the quarterfinals Friday and Saturday (Pistons-Celtics is the headliner) before the semis and the December 11 title game. The twist this year: the championship moves out of Las Vegas for the first time, to the historic Hinkle Fieldhouse in Indianapolis — the gym from 'Hoosiers.' Win or go home, on those loud neon courts.",
+      "say": "The NBA Cup knockout rounds start this weekend — it's win-or-go-home now, and this year they're playing the final at Hinkle Fieldhouse, the gym from Hoosiers. Those bright tournament courts always look wild. You been watching any of it?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Full NBA Cup bracket & schedule (Sports Illustrated)", "url": "https://www.si.com/nba/official-2026-nba-cup-bracket-full-schedule" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎮",
+      "tag": "Culture · Film",
+      "headline": "The 'Jumanji: Open World' trailer is here — the gang's back for Christmas",
+      "body": "Sony dropped the trailer for 'Jumanji: Open World,' the third and final chapter with Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan — and this time the game breaks out into the real world. It hits theaters Christmas Day, making it the big family-crowd option in a packed December at the movies.",
+      "say": "Did you see the new Jumanji trailer? The Rock, Kevin Hart and the whole crew are back for one more, and it's out Christmas Day — looks like the game comes into the real world this time. Those movies are such easy, fun watches. You seen the other two?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "JUMANJI: OPEN WORLD — Official Trailer (Sony Pictures)", "url": "https://www.youtube.com/watch?v=zhApeaHMvfs" },
+        { "kind": "web", "text": "Trailer & details (Empire)", "url": "https://www.empireonline.com/movies/news/jumanji-open-world-trailer-sees-dwayne-johnson-and-co-plug-in-for-one-last-blockbuster-adventure/" }
+      ]
+    },
+    {
+      "cat": "mma",
+      "emoji": "🥊",
+      "tag": "UFC · 335",
+      "headline": "UFC 335 is stacked — Oliveira-Lopes and Pereira-Pavlovich next Friday",
+      "body": "One for the fight fans: UFC 335 goes down December 12 in Las Vegas with a loaded top of the card. Charles Oliveira defends the 'BMF' belt against Diego Lopes, and the co-main is a heavyweight bomb-fest between former two-division champ Alex Pereira and knockout artist Sergei Pavlovich. Bo Nickal's on the card too. Big, loud, December fight night.",
+      "say": "UFC 335 is next Friday and the card's loaded — Pereira against Pavlovich at heavyweight is basically a guaranteed highlight-reel knockout one way or the other. You ever watch the UFC, or more of a boxing guy?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "UFC 335 card & details (UFC.com)", "url": "https://www.ufc.com/event/ufc-335" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎧",
+      "tag": "Culture · Music",
+      "headline": "2 Chainz and Statik Selektah drop 'Playaz Only Live Once'",
+      "body": "New Music Friday has a heavyweight: 2 Chainz teamed up with producer Statik Selektah for 'Playaz Only Live Once,' an 18-track album entirely produced by Statik and absolutely stacked with features — Mary J. Blige, Erykah Badu, Big Sean, T.I., CeeLo Green and more. A warm, old-school-flavored record from one of rap's most likable vets.",
+      "say": "2 Chainz put out a new album today, all produced by Statik Selektah, with a crazy guest list — Mary J. Blige, Erykah Badu, Big Sean. He's just one of those rappers everybody roots for. You listen to much hip-hop?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "web", "text": "Album & tracklist (HotNewHipHop)", "url": "https://www.hotnewhiphop.com/1016923-2-chainz-statik-selektah-playaz-only-live-once-tracklist" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🕰️",
+      "tag": "Culture · TV",
+      "headline": "'The Devil's Hour' returns for its final season — binge it this weekend",
+      "body": "Prime Video just dropped all five episodes of 'The Devil's Hour' Season 3, the last chapter of the twisty British thriller that keeps waking Jessica Raine's character at exactly 3:33 a.m. Peter Capaldi is back as the eerie, mind-bending Gideon, and fans finally get an ending. A perfect dark-outside, one-sitting weekend binge.",
+      "say": "The final season of The Devil's Hour just dropped on Prime — it's that creepy British time-bending thriller with Peter Capaldi, and they released all the episodes at once. Great dark-evening binge. You got a show you're into right now?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Season 3 premiere & cast (TV Insider)", "url": "https://www.tvinsider.com/1199597/the-devils-hour-season-3-cast-premiere-date-trailer" }
+      ]
+    }
+  ]
+}
