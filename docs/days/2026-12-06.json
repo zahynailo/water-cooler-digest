@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-06",
+  "label": "Sunday, December 6, 2026",
+  "items": [
+    {
+      "cat": "ncaaf",
+      "emoji": "🏆",
+      "tag": "College Football · SEC Title",
+      "headline": "Georgia routs Texas 34-17 to win the last-ever SEC Championship",
+      "body": "The final SEC title game in this format went to the Bulldogs: No. 1 Georgia controlled No. 3 Texas 34-17 in Atlanta on Saturday night, with quarterback Gunner Stockton (255 passing yards, a touchdown through the air and another on the ground) named MVP. Texas clawed back from a 24-3 hole to 24-17, but Georgia slammed the door with 10 late points — a third straight conference crown and, almost certainly, the top overall Playoff seed.",
+      "say": "Georgia beat Texas 34-17 in the last SEC Championship Game ever — they're blowing up the whole format next year. That's three conference titles in a row for them now. You follow the college game, or just here for the chaos?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Georgia wins SEC title — recap (CBS Sports)", "url": "https://www.cbssports.com/college-football/news/georgia-texas-live-updates-score-sec-championship-game-2026/live/" },
+        { "kind": "web", "text": "Bulldogs beat Texas for the crown (AJC)", "url": "https://www.ajc.com/sports/2026/12/georgia-beats-texas-in-sec-championship/" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🏈",
+      "tag": "College Football · Playoff",
+      "headline": "Selection Sunday is here — the 12-team Playoff bracket drops this afternoon",
+      "body": "No more projections: the committee reveals the final 12-team College Football Playoff bracket this afternoon (noon ET on ESPN), with Georgia expected to land the No. 1 overall seed after its SEC title. The last piece fell Saturday night, when Indiana held off Cinderella UCLA 31-21 to win the final Big Ten Championship and lock up a spot. First-round games kick off Dec. 18-19.",
+      "say": "They reveal the full College Football Playoff bracket this afternoon — 12 teams, and everyone's already arguing about the last couple of spots. Indiana grabbed one by winning the Big Ten last night. You fill out a bracket for these, or just watch?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Playoff rankings & bracket (CFP)", "url": "https://collegefootballplayoff.com/rankings" },
+        { "kind": "web", "text": "Indiana 31-21 UCLA — final Big Ten title (Eleven Warriors)", "url": "https://www.elevenwarriors.com/the-big-ten/2026/12/166114/indiana-defeats-ucla-31-21-to-win-final-big-ten-championship-game" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏆",
+      "tag": "NBA · Cup Final Four",
+      "headline": "The NBA Cup Final Four is set — Spurs, Hawks, Celtics and Grizzlies left standing",
+      "body": "The in-season tournament is down to four after the quarterfinals wrapped up: Victor Wembanyama's Spurs and the Hawks advanced Friday, and Saturday the Celtics bounced the Pistons 117-103 while the Grizzlies handled the Trail Blazers 102-88. The semifinals go this week, with the trophy game Dec. 11 at Indianapolis' historic Hinkle Fieldhouse — yes, the gym from 'Hoosiers.'",
+      "say": "The NBA Cup is down to its Final Four — Spurs, Hawks, Celtics and Grizzlies — and they're playing the final in the gym from Hoosiers. Those neon tournament courts always look wild. You been keeping up with the NBA this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "2026 NBA Cup bracket & updates (ESPN)", "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates" },
+        { "kind": "web", "text": "Quarterfinal roundup (NBA.com)", "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "Chelsea thump Liverpool, City stumble — and it's derby day for Arsenal",
+      "body": "A big Premier League Saturday: Chelsea rolled Liverpool 3-0 at Stamford Bridge and Manchester City were held 1-1 at Brentford. That opens the door for runaway leaders Arsenal to stretch their lead to six points — if they can win today's North London derby away at Tottenham (kickoff 11:30 a.m. ET). Derbies have a habit of ignoring the table, though, so it won't be a stroll.",
+      "say": "Chelsea hammered Liverpool 3-0 and Man City dropped points yesterday, so Arsenal can pull six clear today — but they've got the North London derby at Tottenham, and those are always chaos. Such an easy one to throw on with a coffee. You ever get into the Premier League?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Results & table (Premier League)", "url": "https://www.premierleague.com/results" },
+        { "kind": "web", "text": "Today's fixtures (Premier League)", "url": "https://www.premierleague.com/fixtures" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Saturday",
+      "headline": "Ovechkin ends his drought in game No. 1,600 as the Caps bury Calgary 10-3",
+      "body": "A milestone night in Washington: Alex Ovechkin played the 1,600th game of his career and snapped a 21-game goal drought on the same evening, adding a goal and an assist as the Capitals steamrolled the Flames 10-3. Dylan Strome and Boone Jenner each scored twice and rookie Cole Hutson racked up four assists. Ten goals in a game — you just don't see that very often.",
+      "say": "Ovechkin ended a long scoreless stretch in his 1,600th NHL game last night, and the Caps hung TEN on Calgary. The guy's still writing records this deep into his career. You follow any hockey?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Capitals 10-3 Flames — recap (CBS Sports)", "url": "https://www.cbssports.com/nhl/gametracker/recap/NHL_20261205_WAS@CGY/" },
+        { "kind": "web", "text": "Scores for Dec. 5 (NHL.com)", "url": "https://www.nhl.com/scores/2026-12-05" }
+      ]
+    },
+    {
+      "cat": "esports",
+      "emoji": "🔫",
+      "tag": "Esports · CS2 Major",
+      "headline": "The CS2 Major is down to eight — playoffs tip off this week in Singapore",
+      "body": "Counter-Strike's biggest event of the year has its playoff bracket locked: the Swiss stages are finished, eight teams remain, and heavyweights like Vitality and G2 are through to the single-elimination rounds. The quarterfinals start Thursday (Dec. 10) and build toward the grand final on Dec. 13 — win or go home from here, in front of a packed Singapore arena.",
+      "say": "That huge Counter-Strike Major in Singapore is down to the final eight teams — playoffs start this week and the grand final's the 13th. The crowds at these things are unreal. You play any CS, or watch the pro scene?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Bracket, schedule & results (HLTV)", "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎅",
+      "tag": "Culture · Box Office",
+      "headline": "Santa's back on the naughty list — 'Violent Night 2' opens as 'Hunger Games' holds No. 1",
+      "body": "The holiday box office got a bloody new entry: 'Violent Night 2,' with David Harbour's brawling Santa — now powerless and trapped in a mall, with Kristen Bell as Mrs. Claus — opened in theaters this weekend. It wasn't enough to knock off 'The Hunger Games: Sunrise on the Reaping,' which is holding the top spot into a third weekend on its way past $260 million. Crowded, fun month at the movies.",
+      "say": "That new Violent Night with the Santa who beats up bad guys is out — total over-the-top holiday fun, and Kristen Bell's Mrs. Claus now. Hunger Games is still winning the box office, though. You making it to the movies this month?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Violent Night 2 — Official Trailer (Universal Pictures)", "url": "https://www.youtube.com/watch?v=FmM2giDwLAE" },
+        { "kind": "web", "text": "Weekend box office roundup (3News)", "url": "https://3news.com/showbiz/movies/weekend-box-office-6-december-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🦎",
+      "tag": "Culture · Music",
+      "headline": "King Gizzard just dropped their 29th album, 'Entropy'",
+      "body": "One for the music heads: the famously prolific Aussie psych-rock band King Gizzard & the Lizard Wizard released 'Entropy' on Friday — their 29th studio album (yes, twenty-ninth). It was Stereogum's Album of the Week: a swirling, hypnotic one-key, one-tempo trip led by singles 'Rogue Wave' and 'Angel.' Nobody in rock works quite like these guys.",
+      "say": "King Gizzard put out their 29th album this week — twenty-ninth! They just never stop. Even if you don't know the band, the sheer output is kind of amazing. You listen to any of that psych-rock stuff?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt",  "text": "King Gizzard & the Lizard Wizard — Angel", "url": "https://www.youtube.com/watch?v=C0ZnUBdl9Vc" },
+        { "kind": "web", "text": "'Entropy' — Album of the Week (Stereogum)", "url": "https://stereogum.com/2523424/album-of-the-week-king-gizzard-the-lizard-wizard-entropy/reviews/album-of-the-week" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🤠",
+      "tag": "Culture · Music",
+      "headline": "Alan Jackson's farewell concert arrives as a live album",
+      "body": "A sweet one for country fans: Alan Jackson's emotional final concert — 'Last Call: One More for the Road,' played to a packed Nissan Stadium in Nashville this past summer with George Strait, Carrie Underwood and a parade of stars sitting in — just landed as a live album. A proper send-off for one of country music's most beloved, plain-spoken songwriters.",
+      "say": "They just put out the live album from Alan Jackson's farewell concert — George Strait and Carrie Underwood came out, the whole thing. If you grew up on any country radio, his songs are in there somewhere. You a country guy at all?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "web", "text": "Inside Alan Jackson's finale concert (AJC)", "url": "https://www.ajc.com/news/2026/06/inside-country-legend-alan-jacksons-triumphant-finale-concert/" }
+      ]
+    }
+  ]
+}
