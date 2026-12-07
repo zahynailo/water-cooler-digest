@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-07",
+  "label": "Monday, December 7, 2026",
+  "items": [
+    {
+      "cat": "f1",
+      "emoji": "🏁",
+      "tag": "F1 · Season Finale",
+      "headline": "Verstappen crashes the party — wins the F1 finale with a late pass",
+      "body": "The 2026 Formula 1 season signed off in Abu Dhabi on Sunday, and newly crowned champ Kimi Antonelli didn't get his fairy-tale victory lap: Max Verstappen hunted down Oscar Piastri and passed him on the second-to-last lap to steal the win, with Piastri second and Antonelli rounding out the podium in third. Antonelli, 19, had already wrapped up his first title weeks ago, but Verstappen made sure the last checkered flag of the year was his.",
+      "say": "F1 wrapped up its season in Abu Dhabi and Verstappen stole the win with a pass on the second-to-last lap — the teenage champ Antonelli had to settle for third on his big day. Those last-lap battles are the best. You ever watch any Formula 1?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Race Highlights — 2026 Abu Dhabi GP (FORMULA 1)", "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA" },
+        { "kind": "web", "text": "Official race result (Formula 1)", "url": "https://www.formula1.com/en/results/2026/races/1302/united-arab-emirates/race-result" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "North London derby ends level — Spurs and Arsenal share the spoils 1-1",
+      "body": "The big one didn't go to plan for the leaders: Mohammed Kudus volleyed Tottenham ahead in the 37th minute, and Arsenal needed a Gabriel header off a Declan Rice free-kick to rescue a 1-1 draw. It means Arsenal stay top but miss the chance to pull further clear — Manchester City (held 1-1 at Brentford) kept the gap at four points. Derbies do love ignoring the table.",
+      "say": "The North London derby ended 1-1 — Spurs went ahead and Arsenal had to dig out an equalizer late. Arsenal are still top, but they couldn't quite put the title race to bed. Those games are always chaos. You follow the Premier League at all?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Results & table (Premier League)", "url": "https://www.premierleague.com/results" },
+        { "kind": "web", "text": "Weekend round-up (World in Sport)", "url": "https://worldinsport.com/premier-league-weekend-round-up-5-6-december-2026/" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Week 13",
+      "headline": "Wild one in the desert — Cardinals stun the Eagles 39-38",
+      "body": "Sunday's highest-scoring game was a heart-stopper: the Arizona Cardinals, leaning on rookies and backups, outlasted the Philadelphia Eagles 39-38 as Philly coughed up a double-digit lead and came up a point short. It's the kind of box score you do a double take at — and a gut-punch for the Eagles' playoff hopes.",
+      "say": "The Cardinals beat the Eagles 39-38 yesterday in a total shootout — Philly blew a big lead and lost by a point to a team playing a bunch of backups. Those one-score madhouse games are the best. You catch much football this year?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Eagles vs. Cardinals — game highlights (NFL)", "url": "https://www.youtube.com/watch?v=ZI_ud5eIe1c" },
+        { "kind": "web", "text": "Week 13: what we learned (NFL.com)", "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏆",
+      "tag": "NBA · Cup Semifinals",
+      "headline": "NBA Cup is down to two games — Celtics-Hawks and Spurs-Grizzlies Tuesday",
+      "body": "The in-season tournament reaches the semifinals tomorrow night (both on Prime Video): the Celtics visit the Hawks, and Victor Wembanyama's Spurs head to Memphis to face the Grizzlies. The two winners meet Thursday, Dec. 11, for the trophy at Indianapolis' historic Hinkle Fieldhouse — yes, the gym from 'Hoosiers.'",
+      "say": "The NBA Cup is down to the semifinals on Tuesday — Celtics-Hawks and Wemby's Spurs at the Grizzlies — and the final's in the gym from Hoosiers. Those neon tournament courts always look wild. You been keeping up with the NBA?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "NBA Cup key dates & schedule (NBA.com)", "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule" },
+        { "kind": "web", "text": "2026 NBA Cup bracket & updates (ESPN)", "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates" }
+      ]
+    },
+    {
+      "cat": "boxing",
+      "emoji": "🥊",
+      "tag": "Boxing · Netflix",
+      "headline": "Fury vs. Joshua is finally happening — Friday, live on Netflix",
+      "body": "After years of near-misses, Britain's two heavyweight giants, Tyson Fury and Anthony Joshua, meet for the very first time this Friday (Dec. 11) at Cardiff's Principality Stadium — and it streams live and free for Netflix members worldwide. A proper old-school big-fight night, no pay-per-view required.",
+      "say": "Fury and Joshua are FINALLY fighting each other on Friday — two huge British heavyweights, and it's live on Netflix for free. Those two circled each other for years. You into boxing at all, or more of a UFC guy?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "Fury vs. Joshua — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=TF2OfNWcL18" },
+        { "kind": "web", "text": "How to watch, live on Netflix (Netflix Tudum)", "url": "https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎬",
+      "tag": "Culture · Film",
+      "headline": "Danny Boyle's 'Ink' hits theaters Friday — the birth of the tabloid",
+      "body": "The 'Slumdog Millionaire' and '28 Days Later' director is back with 'Ink,' a kinetic drama about London in 1969, when two ink-stained mavericks turned a failing newspaper into the brash tabloid that became The Sun. Jack O'Connell stars with Guy Pearce as a young Rupert Murdoch and Claire Foy. It's in select theaters Dec. 11 before hitting Netflix Jan. 8.",
+      "say": "There's a new Danny Boyle movie called Ink out Friday — it's about the wild early days of British tabloids, with Guy Pearce playing a young Rupert Murdoch. The trailer moves a mile a minute, very Danny Boyle. You a fan of his stuff?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "INK — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=IdIaiqvtUCw" },
+        { "kind": "web", "text": "Cast & release details (Netflix Tudum)", "url": "https://www.netflix.com/tudum/articles/ink-release-date-danny-boyle-movie" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🔍",
+      "tag": "Culture · TV",
+      "headline": "Netflix's 'The Murder of JonBenét Ramsey' drops Thursday",
+      "body": "Netflix revisits one of America's most infamous cold cases with a scripted limited series starring Melissa McCarthy (in a rare dramatic turn) and Clive Owen as Patsy and John Ramsey, the parents thrust under a brutal media and police microscope after their 6-year-old daughter's 1996 death. All eight episodes land Dec. 10 — the creators stress it's 'not a whodunit.'",
+      "say": "Netflix has a big scripted series on the JonBenét Ramsey case dropping Thursday — Melissa McCarthy of all people playing the mom, totally against type. That case has fascinated people for almost 30 years. You go in for the true-crime stuff?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt",  "text": "The Murder of JonBenét Ramsey — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=3cSNBmJxHhg" },
+        { "kind": "web", "text": "Trailer & cast (TheWrap)", "url": "https://www.thewrap.com/creative-content/tv-shows/the-murder-of-jonbenet-ramsey-trailer-netflix/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎤",
+      "tag": "Culture · Music",
+      "headline": "Ariana Grande brings the Eternal Sunshine Tour to Peacock this week",
+      "body": "Fresh off 'Wicked,' Ariana Grande is turning her Eternal Sunshine Tour into a two-part Peacock event — a full concert film plus a behind-the-scenes documentary — arriving Dec. 11 and 12. A nice one for anyone who couldn't snag a ticket to the real thing.",
+      "say": "Ariana Grande's putting her whole tour on Peacock this week — a concert film plus a behind-the-scenes doc. Perfect if you like a big polished pop show from the couch. You into her music, or more of a Wicked-era fan?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "yt",  "text": "The Eternal Sunshine Tour — Official Trailer (Peacock / Ariana Grande)", "url": "https://www.youtube.com/watch?v=IUJJ1FEQFE8" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎸",
+      "tag": "Culture · Music",
+      "headline": "Ozzy's final bow — 'Back to the Beginning' arrives as a live album and film",
+      "body": "A big, emotional one for rock fans: 'Back to the Beginning,' the July 2025 Villa Park concert that was Ozzy Osbourne's last-ever show — and Black Sabbath's final reunion — before his passing gets its full release Friday across CD, vinyl, Blu-ray and film. It captures all 35 songs from a star-studded send-off for the godfather of heavy metal.",
+      "say": "The recording of Ozzy Osbourne's final concert is coming out Friday — his last-ever show with Black Sabbath before he passed. Even if you're not a metal person, the guy was a total legend. You have an Ozzy or Sabbath song you love?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt",  "text": "Ozzy Osbourne — 'Mr. Crowley' live at Back to the Beginning (Ozzy Osbourne)", "url": "https://www.youtube.com/watch?v=UzIv-eIF6HE" },
+        { "kind": "web", "text": "Release details (uDiscover Music)", "url": "https://www.udiscovermusic.com/news/ozzy-osbourne-black-sabbath-back-to-the-beginning/" }
+      ]
+    }
+  ]
+}
