@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-08",
+  "label": "Tuesday, December 8, 2026",
+  "items": [
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Monday Night",
+      "headline": "Seahawks run riot — Seattle bury the Cowboys 36-10",
+      "body": "Zach Charbonnet rumbled for 111 yards and two scores as Seattle piled up 208 on the ground and ripped off 29 straight points. Dallas (5-8) is just about cooked.",
+      "say": "Did you catch the Cowboys last night? Seattle made that look way too easy.",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "web", "text": "MNF recap", "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-seahawks-embarrass-cowboys-36-10" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Champions League",
+      "headline": "Champions League is back midweek — and it's Arsenal vs Real Madrid",
+      "body": "The league phase rolls on Tuesday and Wednesday, and the tie of the round is a beauty: table-topping Arsenal host Real Madrid on Wednesday, with Liverpool, Dortmund and PSG all in action too.",
+      "say": "Arsenal–Real Madrid on Wednesday — that's the one I'm circling. You watching?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "This week's CL preview", "url": "https://www.premierleague.com/en/news/4491129/all-you-need-to-know-for-this-weeks-champions-league-matches" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🏈",
+      "tag": "College Football · Playoff",
+      "headline": "The 12-team Playoff bracket is set — first-round matchups are in",
+      "body": "Georgia, Utah, Notre Dame and Wake Forest grabbed the four byes. It kicks off Friday, Dec. 18 with No. 12 Boise State at No. 5 Texas, then four more on-campus games Saturday.",
+      "say": "The Playoff field's locked — Boise State at Texas to open it. Who's winning it all?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Full bracket & schedule", "url": "https://www.si.com/fannation/college/cfb-hq/schedules/2026-27-college-football-playoff-full-schedule-dates-tv-coverage-host-venues" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Highlight",
+      "headline": "Sid the Kid does it again — Crosby's OT winner sinks the Sharks",
+      "body": "Sidney Crosby tied it late on the power play and then buried the overtime winner as the Penguins edged San Jose 2-1. The man simply does not age.",
+      "say": "Crosby's still ending games in overtime — unreal that he's been doing this for 20 years.",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "web", "text": "Night's goals on NHL.com", "url": "https://www.nhl.com/video/all-of-saturday-s-goals-6409340930112" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Cup Semifinals",
+      "headline": "NBA Cup Final Four night — win and you're in Friday's final",
+      "body": "Boston–Atlanta and San Antonio–Memphis go tonight. The two winners head to Indianapolis' historic Hinkle Fieldhouse for Friday's title game — the first Cup final outside Las Vegas.",
+      "say": "NBA Cup semis are tonight — Wemby's Spurs are two wins from the trophy.",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Semifinals preview", "url": "https://www.aol.com/nba-cup-semifinals-set-hawks-060802925.html" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🏆",
+      "tag": "Culture · Awards",
+      "headline": "Golden Globe noms are in — Nolan's 'The Odyssey' leads with nine",
+      "body": "The 2027 nominations dropped Monday, and Christopher Nolan's sprawling 'The Odyssey' paced the field with nine nods — his most-nominated film ever. Awards season is officially on.",
+      "say": "Golden Globe noms are out and The Odyssey cleaned up — have you seen it yet?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "'The Odyssey' — trailer", "url": "https://www.youtube.com/watch?v=f_bKjZeJBBI" },
+        { "kind": "web", "text": "Full nominations list", "url": "https://www.npr.org/2026/12/07/nx-s1-6058163/2027-golden-globe-nominations-list" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎮",
+      "tag": "Culture · Gaming",
+      "headline": "The Game Awards go down Thursday — GTA VI leads the way",
+      "body": "Gaming's biggest night is this Thursday. Grand Theft Auto VI tops the nominations with eight, including Game of the Year, where it's up against Zelda: Ocarina of Time, Resident Evil Requiem and 007 First Light.",
+      "say": "Game Awards are Thursday — GTA VI for Game of the Year, or does something sneak the upset?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Grand Theft Auto VI — Trailer 2", "url": "https://www.youtube.com/watch?v=VQRLujxTm3c" },
+        { "kind": "web", "text": "How to watch & nominees", "url": "https://www.dexerto.com/gaming/the-game-awards-2026-3428374" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎬",
+      "tag": "Culture · Film",
+      "headline": "Robert Eggers' 'Werwulf' is howling toward Christmas Day",
+      "body": "The 'Nosferatu' director's next nightmare — a muddy, medieval werewolf tale starring Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe — hits theaters Dec. 25. The new trailer is gloriously creepy.",
+      "say": "Eggers made a werewolf movie for Christmas Day — the trailer looks terrifying.",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "'Werwulf' — official trailer", "url": "https://www.youtube.com/watch?v=CL1EFACsWag" },
+        { "kind": "web", "text": "Trailer breakdown", "url": "https://www.dreadcentral.com/trailer/590271/werwulf-new-trailer-teases-robert-eggers-brutal-transformation-horror/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎵",
+      "tag": "Culture · Music",
+      "headline": "Hard to believe: Post Malone's 'Stoney' turns 10",
+      "body": "Posty's debut — the one with 'Congratulations' and 'White Iverson' — dropped back in December 2016. A decade on, it's still a cookout and road-trip staple.",
+      "say": "Post Malone's first album is 10 years old this week. Feel old yet?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt", "text": "'Congratulations' — official video", "url": "https://www.youtube.com/watch?v=SC4xMk98Pdc" },
+        { "kind": "web", "text": "About the album", "url": "https://en.wikipedia.org/wiki/Stoney_(Post_Malone_album)" }
+      ]
+    }
+  ]
+}
