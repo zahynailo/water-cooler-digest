@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-09",
+  "label": "Wednesday, December 9, 2026",
+  "items": [
+    {
+      "cat": "nba",
+      "emoji": "🏆",
+      "tag": "NBA · Cup Final",
+      "headline": "It's set: Celtics vs. Spurs for the NBA Cup on Friday",
+      "body": "The semifinals delivered Tuesday night and gave us a dream final. Victor Wembanyama was a monster — 35 points, 14 rebounds and 3 blocks (20 of those points in the first quarter!) — as San Antonio handled Memphis 109-91. In the other one, Jayson Tatum poured in 33 with 10 boards and the Celtics pulled away from Atlanta 111-97. Now Boston and the Spurs meet Friday for the trophy at Indianapolis' historic Hinkle Fieldhouse, the gym from 'Hoosiers.'",
+      "say": "The NBA Cup final is locked in — Celtics vs. Wemby's Spurs on Friday, and Wembanyama dropped 35 in the semi. That matchup's got a little bit of everything. You been keeping an eye on the NBA this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Semifinal recap & the night's top plays (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-9-2026" },
+        { "kind": "web", "text": "Cup final matchups & schedule (FOX Sports)", "url": "https://www.foxsports.com/articles/nba/nba-cup-semifinal-matchups-set-celticshawks-spursgrizzlies" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Champions League",
+      "headline": "Pep's homecoming goes sour — Barcelona edge Man City 2-1 at the Camp Nou",
+      "body": "The one everybody circled lived up to it. Pep Guardiola went back to his old club and left empty-handed: Fermín López put Barça ahead early, Erling Haaland leveled it for City just after the hour, and Raphinha won it with 12 minutes to go for a 2-1 Barcelona victory in the Champions League. A big result that nudges Barça up the league-phase table and leaves City scrambling for a top finish.",
+      "say": "Barcelona beat Pep's Man City 2-1 at the Camp Nou last night — Raphinha with the late winner. Pep going back to Barcelona is always a storyline. You ever watch any Champions League?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Match details & scorers (FC Barcelona)", "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🏈",
+      "tag": "College Football · Heisman",
+      "headline": "A wide receiver is the Heisman favorite — Jeremiah Smith headlines the four finalists",
+      "body": "The Heisman finalists are in New York, and the storyline is a rare one: Ohio State's Jeremiah Smith, a receiver, is the clear favorite after leading the country in catches and touchdowns (94 grabs, 1,572 yards). He's joined by three quarterbacks — Utah's Devon Dampier (who went 13-0), Miami's Darian Mensah, and Wake Forest's Gio Lopez, the first Demon Deacon ever to make it. The winner's revealed Saturday night on ABC.",
+      "say": "A wide receiver is the Heisman favorite this year — Ohio State's Jeremiah Smith — which almost never happens; it's usually a quarterback. They hand it out Saturday. You follow the college game at all?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "The four finalists (Heisman.com)", "url": "https://www.heisman.com/articles/dampier-lopez-mensah-smith-named-2026-heisman-finalists/" },
+        { "kind": "web", "text": "Finalists & ceremony details (NCAA.com)", "url": "https://www.ncaa.com/news/football/article/2026-12-07/2026-heisman-trophy-finalists-dampier-lopez-mensah-smith-named-top-four" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Thursday Night",
+      "headline": "Thursday night football is back — Vikings at Patriots",
+      "body": "A short week kicks off Week 14: the Minnesota Vikings head to New England to face the Patriots on Thursday night (8:15 ET on Prime Video). Both teams are still very much in the playoff mix, so there's a little juice on this one beyond just the midweek fix of football.",
+      "say": "Thursday night it's Vikings at the Patriots — both teams still fighting for a playoff spot, so it actually matters. You been watching much football this year, or more of a weekend-only guy?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "This week's schedule (NFL.com)", "url": "https://www.nfl.com/schedules/" }
+      ]
+    },
+    {
+      "cat": "esports",
+      "emoji": "🔫",
+      "tag": "Esports · CS2 Major",
+      "headline": "Win-or-go-home: the CS2 Major playoff bracket is set in Singapore",
+      "body": "Counter-Strike's biggest event hits the single-elimination stage Thursday, and the quarterfinal draw is a good one: ZywOo and star-studded Vitality face 1win, FURIA open against Spirit, and G2 draw Ninjas in Pyjamas. It's best-of-three from here, in front of a packed Singapore Indoor Stadium, building to a best-of-five grand final on Dec. 13. No safety net now.",
+      "say": "The Counter-Strike Major in Singapore is down to the win-or-go-home bracket — Vitality, G2, FURIA all still alive, with the final on the 13th. The crowds at these things are unreal. You play any CS, or watch the pro scene?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Bracket, schedule & results (HLTV)", "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎸",
+      "tag": "Culture · Music",
+      "headline": "The Rock Hall induction just hit TV — Oasis, Wu-Tang and Phil Collins go in",
+      "body": "If you missed the ceremony, now's your chance: the 2026 Rock & Roll Hall of Fame Induction aired on ABC this week and started streaming on Disney+ and Hulu today. It's a stacked class — Phil Collins, Oasis, Wu-Tang Clan, Billy Idol, Iron Maiden, Sade, Luther Vandross and Joy Division/New Order — basically a playlist for every taste in one night.",
+      "say": "The Rock Hall induction is up on streaming now — Oasis, Wu-Tang and Phil Collins all going in the same year. Kind of a wild mix. Who's the one act you think absolutely belongs in there?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "The full 2026 class (Rock Hall)", "url": "https://rockhall.com/press-release/the-rock-roll-hall-of-fame-reveals-2026-inductees/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎭",
+      "tag": "Culture · Film",
+      "headline": "Jesse Eisenberg's 'The Debut' hits theaters Friday — Julianne Moore vs. Paul Giamatti",
+      "body": "After his Oscar-winning 'A Real Pain,' Jesse Eisenberg is back behind the camera with 'The Debut,' a sharp, song-filled A24 comedy about a small-town community theater group losing its mind over a big production. Julianne Moore plays a housewife who gets cast and becomes completely consumed by it, squaring off against Paul Giamatti's tyrannical director. It opens in select theaters Friday, Dec. 11.",
+      "say": "There's a new Jesse Eisenberg movie out Friday — a community-theater comedy with Julianne Moore and Paul Giamatti basically at war over a musical. The trailer's really funny. You a fan of his stuff?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "The Debut — Official Trailer (A24)", "url": "https://www.youtube.com/watch?v=clyzHmBx43E" },
+        { "kind": "web", "text": "About the film (A24)", "url": "https://a24films.com/films/the-debut" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎵",
+      "tag": "Culture · Music",
+      "headline": "Noah Kahan bottles up the tour — 'Live From The Great Divide' lands Friday",
+      "body": "Noah Kahan is turning this summer's sold-out Great Divide world tour into a 16-track live album, 'Live From The Great Divide,' out Friday (Dec. 11). It's all crowd-singalong, folk-pop energy from one of the most quietly huge artists going right now. If you've never really sat with him, his long-awaited Tiny Desk set earlier this year is the perfect four-song intro.",
+      "say": "Noah Kahan's dropping a live album from his tour this Friday — he's become one of those artists where the whole crowd sings every word back. You into his stuff, or is that more of a younger-crowd thing?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt", "text": "Noah Kahan — Tiny Desk Concert (NPR Music)", "url": "https://www.youtube.com/watch?v=M34D3Ktovfw" },
+        { "kind": "web", "text": "Live album details (Spin)", "url": "https://www.spinmagazine.com/2026/11/noah-kahan-live-album/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🏜️",
+      "tag": "Culture · Film",
+      "headline": "The wait's almost over — 'Dune: Part Three' lands Dec. 18",
+      "body": "Denis Villeneuve's 'Dune' finale is just over a week out, hitting theaters Dec. 18 with Timothée Chalamet, Zendaya and Robert Pattinson. It's one of the most anticipated movies of the year, and it opens the same weekend as 'Avengers: Doomsday' — so December's about to be an absolute brawl at the box office. The trailer alone is worth the price of a big screen.",
+      "say": "The last Dune movie is out next week — the trailer looks massive. It's basically going head-to-head with the new Avengers the same weekend. You caught up on the first two, or did Dune never hook you?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Dune: Part Three — Official Trailer (Warner Bros.)", "url": "https://www.youtube.com/watch?v=RXZhOVd5WWM" },
+        { "kind": "web", "text": "Dec. 18 release schedule (Box Office Mojo)", "url": "https://www.boxofficemojo.com/calendar/2026-12-18/" }
+      ]
+    }
+  ]
+}
