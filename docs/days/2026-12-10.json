@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-10",
+  "label": "Thursday, December 10, 2026",
+  "items": [
+    {
+      "cat": "us",
+      "emoji": "⚽",
+      "tag": "Soccer · MLS Cup",
+      "headline": "MLS is down to four — conference finals go this weekend",
+      "body": "American soccer's biggest weekend is here: the MLS Cup conference finals play out Friday and Saturday. In the East it's New England against Charlotte FC, who are in their first-ever conference final; out West the top-seeded Vancouver Whitecaps host St. Louis CITY, who already won a trophy this year. The two winners meet Dec. 18 for MLS Cup on FOX.",
+      "say": "The MLS conference finals are this weekend — win and you're playing for the Cup next Friday. Vancouver and St. Louis out west is a good one. You follow any MLS, or strictly the European stuff?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Conference final matchups & schedule (MLSsoccer.com)", "url": "https://www.mlssoccer.com/news/audi-2026-mls-cup-playoffs-conference-final-matchups-schedule" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "Big Premier League Saturday — Man City host Chelsea",
+      "body": "After a midweek of Champions League, the league is back and the pick of the weekend is Manchester City vs. Chelsea on Saturday — two heavyweights both chasing runaway leaders Arsenal, who have a gentler-looking home date with Bournemouth. The nightcap's a beauty too: Liverpool host Tottenham on Monday night.",
+      "say": "Man City–Chelsea on Saturday is the one I'm circling this weekend — both of them trying to chase down Arsenal. Perfect late-morning, coffee-in-hand game over here. You ever get into the Premier League?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "This weekend's fixtures (Premier League)", "url": "https://www.premierleague.com/fixtures" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Week 14",
+      "headline": "A division-title kind of Sunday — Steelers-Ravens and Colts-Jaguars",
+      "body": "Week 14 is loaded with games that actually move the standings. In the early window, Pittsburgh and Baltimore (both 6-6) square off for first place in the AFC North, while Indianapolis and Jacksonville (both 8-4) do the same in the AFC South. Then Sunday night it's Josh Allen and the Bills at Lambeau Field to face the Packers.",
+      "say": "Sunday's got a couple of straight-up division showdowns — Steelers-Ravens and Colts-Jaguars — plus Bills at Lambeau on Sunday night. December football when it all matters is the best. You been keeping up this season?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Week 14 schedule (NFL.com)", "url": "https://www.nfl.com/schedules/2026/by-week/reg-14" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🎖️",
+      "tag": "College Football · Army-Navy",
+      "headline": "America's Game — Army and Navy renew it Saturday at MetLife",
+      "body": "One of the great traditions in sports: the 127th Army-Navy Game kicks off Saturday at 3 p.m. ET on CBS — and for the first time it's being played at MetLife Stadium outside New York City. Records don't matter here; it's pageantry, the march-on, and two academies that genuinely can't stand to lose to each other.",
+      "say": "Army-Navy is Saturday — even if you don't follow college football, it's worth catching for the whole spectacle of it. First time they've ever played it at MetLife, too. You ever watch that one?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "How to watch Army vs. Navy 2026 (Paramount+)", "url": "https://www.paramountplus.com/sneak-peak/army-vs-navy-2026-how-to-watch/" }
+      ]
+    },
+    {
+      "cat": "esports",
+      "emoji": "🔫",
+      "tag": "Esports · CS2 Major",
+      "headline": "The CS2 Major reaches its climax — grand final is Sunday in Singapore",
+      "body": "Counter-Strike's biggest event of the year is in its win-or-go-home finish: the quarterfinals run today, the semifinals Saturday, and the best-of-five grand final crowns a champion Sunday (Dec. 13) in front of a packed Singapore Indoor Stadium. No safety net now — one bad map and your Major is over.",
+      "say": "That huge Counter-Strike Major in Singapore crowns its champion this Sunday — it's down to the win-or-go-home rounds now. The crowds at these finals are unreal. You play any CS, or just watch the pro scene?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Bracket, schedule & results (HLTV)", "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎧",
+      "tag": "Culture · Music",
+      "headline": "Justice scored 'GTA VI' — and the full soundtrack lands Friday",
+      "body": "Fun one for music and gaming heads alike: French electronic duo Justice composed the original score for Grand Theft Auto VI, and the standalone album — 30-plus tracks — drops Friday, Dec. 11. Their pulsing, cinematic sound is all over that jaw-dropping launch trailer, so if you liked the vibe of the game reveal, this is where it came from.",
+      "say": "Did you know the duo Justice did the whole score for the new GTA? The soundtrack album comes out Friday. Even if you don't game, that launch trailer was everywhere. You into any of that electronic stuff?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Grand Theft Auto VI — Launch Trailer (Rockstar Games)", "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY" },
+        { "kind": "web", "text": "About the score album (GTABoom)", "url": "https://gtaboom.com/the-gta-6-original-score-by-justice-arrives-on-december-11-c600" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🕵️",
+      "tag": "Culture · TV",
+      "headline": "'Only Murders' crossed the pond — it's 'Only Murders in London' now",
+      "body": "Season 6 of the Steve Martin / Martin Short / Selena Gomez comedy just started streaming on Hulu, and this time the trio trade the Arconia for London to chase the mystery of Cinda Canning's death. The guest list is absurd — Meryl Streep, Olivia Colman, Tina Fey, Nicola Coughlan and more. New episodes drop every Tuesday.",
+      "say": "The new Only Murders season is up — they shipped the whole trio off to London this time, with Meryl Streep and Olivia Colman in it. It's such a cozy, fun watch. You ever get into that show?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Only Murders in London — Official Trailer (Hulu)", "url": "https://www.youtube.com/watch?v=Pqb80zv19V4" },
+        { "kind": "web", "text": "Trailer, cast & details (TVLine)", "url": "https://www.tvline.com/2319118/only-murders-in-the-building-season-6-trailer-london-cast-hulu/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "⚡",
+      "tag": "Culture · TV",
+      "headline": "Back to Hogwarts — HBO's new 'Harry Potter' premieres Christmas Day",
+      "body": "The most anticipated TV debut of the holidays: HBO Max's 'Harry Potter and the Philosopher's Stone,' an eight-episode do-over of the first book, arrives Christmas Day (Dec. 25). Newcomer Dominic McLaughlin plays Harry, with John Lithgow as Dumbledore and Nick Frost as Hagrid. The teaser alone sent every millennial straight back to Platform 9¾.",
+      "say": "The new Harry Potter series starts on HBO on Christmas Day — a whole fresh cast doing the first book as a TV show. Bold move remaking something that beloved. You a Potter person, or did that whole thing pass you by?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Harry Potter and the Philosopher's Stone — Official Teaser (HBO Max)", "url": "https://www.youtube.com/watch?v=RIu4sFKGi6E" },
+        { "kind": "web", "text": "Teaser & premiere details (HarryPotter.com)", "url": "https://www.harrypotter.com/news/watch-the-new-teaser-trailer-for-hbo-original-series-harry-potter-and-the-philosophers-stone" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🍿",
+      "tag": "Culture · Box Office",
+      "headline": "Calm before the storm — 'Hunger Games' still ruling the box office",
+      "body": "The theaters are catching their breath before next weekend's monster double-bill of 'Dune: Part Three' and 'Avengers: Doomsday' (both Dec. 18). For now 'The Hunger Games: Sunrise on the Reaping' is still No. 1, holding strong into its third weekend near $22 million, with the goofy 'Violent Night 2' and a new 'Focker' sequel scrapping behind it.",
+      "say": "The movies are kind of in a holding pattern this week — Hunger Games is still number one — but next weekend's insane with new Dune AND new Avengers the same day. You planning to see either of those?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Weekend box office chart (The Numbers)", "url": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/04" }
+      ]
+    }
+  ]
+}
