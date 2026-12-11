@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-11",
+  "label": "Friday, December 11, 2026",
+  "items": [
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Champions League",
+      "headline": "Six first-half goals — Real Madrid stun Arsenal 4-2 at the Emirates",
+      "body": "One of the wildest 45 minutes you'll see: Wednesday's Champions League opener in London was 4-2 at halftime, with Kylian Mbappé scoring twice and Real Madrid racing out to a lead the Gunners couldn't claw all the way back. It's Madrid's first-ever win over Arsenal, and it shoots them to the top of the league-phase table at a perfect six wins from six — while Arsenal tumble down the standings with two games left.",
+      "say": "Did you see Real Madrid beat Arsenal 4-2 in the Champions League? Six goals in the first half — total chaos — and it's somehow Madrid's first win over them ever. Mbappé had two. You ever watch any of the European stuff?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Match report & goals (ESPN)", "url": "https://www.espn.com/soccer/report/_/gameId/401915367" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏆",
+      "tag": "NBA · Cup Final",
+      "headline": "Trophy night — Celtics and Wemby's Spurs play for the NBA Cup tonight",
+      "body": "The NBA Cup comes down to one game tonight: Jayson Tatum's Celtics vs. Victor Wembanyama's Spurs for the whole thing, and for the first time the final's being played at Indianapolis' historic Hinkle Fieldhouse — yes, the gym from 'Hoosiers.' Boston's chasing more hardware; San Antonio and the 7-foot-4 Wemby are hunting the franchise's first piece of silverware of the new era. Win-or-go-home, on those loud neon courts.",
+      "say": "The NBA Cup final is tonight — Tatum's Celtics against Wembanyama's Spurs, in the gym from Hoosiers of all places. One game for the trophy. That Wemby kid is must-watch TV. You been catching any of it?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "NBA Cup key dates & schedule (NBA.com)", "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Around the League",
+      "headline": "Cooper Flagg flirts with a triple-double as KD's Rockets win a 7th straight",
+      "body": "Fun night around the league Thursday: rookie sensation Cooper Flagg stuffed the sheet with 25 points, 10 assists and 8 rebounds as Dallas ran past Portland. Kevin Durant poured in 33 to push Houston's winning streak to seven, Giannis and the Heat buried Cleveland by 50 (!), and Steph Curry's Warriors blew out Denver. December hoops is heating up.",
+      "say": "Cooper Flagg had like 25-10-8 last night — the rookie's turning into appointment viewing already. And KD's Rockets have won seven in a row. You keeping up with the NBA this year, or waiting for the playoffs?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Thursday's recap & top performances (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-11-2026" }
+      ]
+    },
+    {
+      "cat": "boxing",
+      "emoji": "🥊",
+      "tag": "Boxing · Netflix",
+      "headline": "It's finally fight night — Fury vs. Joshua tonight, free on Netflix",
+      "body": "After years of circling each other, Britain's two heavyweight giants, Tyson Fury and Anthony Joshua, finally share a ring tonight at Cardiff's Principality Stadium — and it streams live and free for Netflix members. No pay-per-view, no fuss: just a proper old-school big-fight night that casual and hardcore fans alike have waited ages for.",
+      "say": "Fury and Joshua FINALLY fight tonight — two massive British heavyweights, and it's free on Netflix, which is wild for a fight this big. They've dodged each other for years. You into boxing at all, or more of a UFC person?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Fury vs. Joshua — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=TF2OfNWcL18" },
+        { "kind": "web", "text": "How to watch, live on Netflix (Netflix Tudum)", "url": "https://www.netflix.com/tudum/features/tyson-fury-anthony-joshua-live-on-netflix" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎮",
+      "tag": "Culture · Gaming",
+      "headline": "GTA VI cleans up — crowned Game of the Year at The Game Awards",
+      "body": "Gaming's big night in Los Angeles went exactly how everyone figured: Grand Theft Auto VI took Game of the Year and swept up a record haul of trophies Thursday, making it the most-awarded game in the show's history. Even if you don't game, this is the one everybody's going to be talking about heading into the holidays — the launch trailer alone has been inescapable.",
+      "say": "GTA VI won Game of the Year at The Game Awards last night and basically swept the whole show — most-awarded game ever. That thing is a genuine cultural event at this point. You play, or just watch the chaos from the sidelines?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Grand Theft Auto VI — Launch Trailer (Rockstar Games)", "url": "https://www.youtube.com/watch?v=rz1B4B2yBZY" },
+        { "kind": "web", "text": "Full winners list (Variety)", "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎧",
+      "tag": "Culture · Music",
+      "headline": "Spotify Wrapped is out — and Bad Bunny is king for a record 5th time",
+      "body": "Everyone's sharing their Wrapped again: Bad Bunny was the world's most-streamed artist for a record fifth time, racking up more than 19.5 billion streams — the first artist ever to do it five times. The top global song was a slow-burn surprise: Djo's 'End of Beginning,' the dreamy 2022 track from 'Stranger Things' actor Joe Keery that just refuses to die. (Stateside, Drake topped the artist list.)",
+      "say": "Did your Spotify Wrapped embarrass you this year? Bad Bunny was number one in the world for a record fifth time, and the top song was that Djo 'End of Beginning' one from the Stranger Things guy. Who was your top artist?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt", "text": "Djo — End of Beginning (Official Lyric Video)", "url": "https://www.youtube.com/watch?v=EoVQ_TQFJy0" },
+        { "kind": "web", "text": "Bad Bunny's record 5th crown (Music Business Worldwide)", "url": "https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎤",
+      "tag": "Culture · Film",
+      "headline": "George Michael's lost 'Faith Tour' concert film hits US theaters",
+      "body": "A gorgeous one for the nostalgia crowd: a never-before-released concert film of George Michael's legendary 1988 Faith Tour — restored from a 14-camera, 35mm shoot of two Paris shows — arrives in US theaters and IMAX this weekend. 'Faith,' 'Careless Whisper,' 'Father Figure,' the whole run, cleaned up and on a big screen nearly 40 years later. A proper event for anyone who grew up on those songs.",
+      "say": "There's a restored George Michael concert film from his 1988 tour hitting theaters this weekend — 'Careless Whisper,' 'Faith,' all of it on the big screen. Those songs are just timeless. You a George Michael person at all?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "George Michael: The Faith Tour — Official Trailer", "url": "https://www.youtube.com/watch?v=F3JOyA5NY8I" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "💍",
+      "tag": "Culture · TV",
+      "headline": "A lush new 'Pride and Prejudice' just landed on Netflix",
+      "body": "Netflix's six-part take on Jane Austen's classic is streaming now, and it's a stacked one: Emma Corrin as Elizabeth Bennet, Jack Lowden as Mr. Darcy, and Olivia Colman as Mrs. Bennet, all written by 'Everything I Know About Love' author Dolly Alderton. Cozy, yearning, perfect-for-a-gray-December prestige comfort viewing — and exactly the kind of show that takes over the group chat.",
+      "say": "There's a brand-new Pride and Prejudice on Netflix — Emma Corrin and Jack Lowden, with Olivia Colman as the mom. Ideal cozy winter-weekend watch. Are you into the Austen stuff, or does that genre lose you?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Cast, trailer & details (Netflix Tudum)", "url": "https://www.netflix.com/tudum/articles/pride-and-prejudice-cast-photos-release-date-news" }
+      ]
+    }
+  ]
+}
