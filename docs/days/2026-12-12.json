@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-12",
+  "label": "Saturday, December 12, 2026",
+  "items": [
+    {
+      "cat": "boxing",
+      "emoji": "🥊",
+      "tag": "Boxing · Heavyweight",
+      "headline": "AJ gets his hand raised — Joshua edges Fury in a messy 'Battle of Britain'",
+      "body": "After years of circling each other, Anthony Joshua and Tyson Fury finally shared a ring in Cardiff on Friday night (live and free on Netflix) — and Joshua came out on top by majority decision to become a three-time heavyweight world champion. Nobody's calling it a classic: the two giants spent long stretches wrestling and holding, and the crowd let them hear it. But Joshua got the win in the fight Britain waited the better part of a decade for.",
+      "say": "Did you catch that Fury–Joshua fight on Netflix? Joshua won it on the cards — bit of a grappling match, honestly — but those two finally fighting after all these years was a moment. You watch any of it?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "How it went down (ESPN)", "url": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏆",
+      "tag": "NBA · Cup Final",
+      "headline": "Banner night in the 'Hoosiers' gym — Celtics grind out the NBA Cup, 94-84",
+      "body": "The NBA Cup came down to a defensive slugfest at Indianapolis' historic Hinkle Fieldhouse, and Boston locked it down: the Celtics held Victor Wembanyama's Spurs to 84 and won 94-84, with Paul George pouring in 22 to hold off a late San Antonio surge. Jayson Tatum took home tournament MVP — even though the 7-foot-4 Wemby was arguably the best player on the floor in defeat. First piece of hardware of the season goes to the Celtics.",
+      "say": "The Celtics won the NBA Cup last night — in that gym from Hoosiers, of all places. Low-scoring grinder, but Boston got it done and Tatum took MVP. That Wemby kid is unreal to watch even in a loss. You keeping up with the NBA this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Cup final recap (NBA.com)", "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates" }
+      ]
+    },
+    {
+      "cat": "us",
+      "emoji": "⚽",
+      "tag": "Soccer · MLS Cup",
+      "headline": "One win from the Cup — both MLS conference finals go tonight",
+      "body": "American soccer's survive-and-advance night is here: both conference finals kick off tonight (9 p.m. ET), with a spot in the Dec. 18 MLS Cup final on the line. Out West, the top-seeded Vancouver Whitecaps host St. Louis CITY at a rocking BC Place; in the East, the New England Revolution face Charlotte FC, who are playing in the first conference final in the young club's history. Win and you're playing for the whole thing next Friday.",
+      "say": "Both MLS conference finals are tonight — winner goes to the Cup final next week. Charlotte's in their first one ever, which is a fun little underdog story. You follow any MLS, or strictly the European stuff?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Conference final schedule & matchups (MLSsoccer.com)", "url": "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-finals" }
+      ]
+    },
+    {
+      "cat": "mma",
+      "emoji": "🥋",
+      "tag": "UFC · UFC 335",
+      "headline": "A loaded Vegas card — UFC 335 brings the 'BMF' belt and Poatan tonight",
+      "body": "The UFC closes out the year with a stacked pay-per-view tonight at Las Vegas' T-Mobile Arena. The main event is a fan-favorite scrap for the 'BMF' title, with Charles Oliveira defending against Diego Lopes, and the co-main is a straight-up heavyweight slugfest: knockout king Alex 'Poatan' Pereira against the enormous-hitting Sergei Pavlovich. Rising star Bo Nickal is on the card too. It's a big combat-sports weekend on both sides of the Atlantic.",
+      "say": "UFC's got a big one tonight — Oliveira defending the 'BMF' belt and Pereira in a heavyweight banger. The whole card looks fun. You more of a UFC guy or a boxing guy? Because it's a huge weekend for both.",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "UFC 335 card & details (Heavy)", "url": "https://heavy.com/sports/ufc/bmf-title-ufc-335-las-vegas/" }
+      ]
+    },
+    {
+      "cat": "esports",
+      "emoji": "🔫",
+      "tag": "Esports · CS2 Major",
+      "headline": "NAVI punch their ticket — the CS2 Major title is decided Sunday in Singapore",
+      "body": "Counter-Strike's biggest event of the year has its first finalist: Natus Vincere swept G2 2-0 in the semifinals to reach their first Major grand final since Copenhagen 2024, in front of a packed Singapore Indoor Stadium. They'll face the other semifinal winner in a best-of-five for the trophy on Sunday (Dec. 13). One Major, one night, everything on the line.",
+      "say": "That huge Counter-Strike Major in Singapore crowns its champ tomorrow — NAVI already booked their spot in the final, their first in a couple of years. The crowds at these things are electric. You play any CS, or just watch the pros?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Bracket, schedule & results (HLTV)", "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎧",
+      "tag": "Culture · Music",
+      "headline": "Kid Cudi goes full dance floor — surprise album 'Visions in the Night'",
+      "body": "One for the music heads: Kid Cudi just dropped 'Visions in the Night,' his first-ever dance album, under a new alias — RAGER, a nod to his old 'Mr. Rager' days. He reportedly knocked the whole thing out in two days in Paris: a mostly-instrumental, pulsing electronic trip that's a real left turn from the moody hip-hop he's known for. Perfect something-new to throw on this weekend.",
+      "say": "Kid Cudi put out a surprise dance album — like, full electronic, not his usual stuff — and apparently made the whole thing in two days in Paris. Wild. You ever been into his music, or is he not really on your radar?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "web", "text": "About the album (The Music Universe)", "url": "https://themusicuniverse.com/kid-cudi-releases-first-dance-album/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎤",
+      "tag": "Culture · TV",
+      "headline": "'Timberlake' — Apple TV's four-part JT documentary just landed",
+      "body": "Apple TV dropped the first two parts of 'Timberlake,' a four-part documentary on Justin Timberlake directed by Oscar winner Fisher Stevens (the 'Beckham' doc). It's a surprisingly candid look back across three decades — the NSYNC years, the solo superstardom, and the messier headlines (the Super Bowl with Janet Jackson, the Britney era, his 2024 DWI). The last two episodes roll out Dec. 18 and 23.",
+      "say": "There's a new Justin Timberlake doc on Apple TV — four parts, and it actually digs into all the controversial stuff, not just the hits. Kind of wild how much of our pop culture that guy ran through. You an NSYNC-era person at all?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "What it covers & how to watch (TV Insider)", "url": "https://www.tvinsider.com/1305296/timberlake-documentary-justin-premiere-apple-tv-how-to-watch/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "📺",
+      "tag": "Culture · TV",
+      "headline": "De Niro hosts SNL tonight — with a Slayyyter debut",
+      "body": "Saturday Night Live is new tonight and it's a fun pairing: screen legend Robert De Niro hosts for the fourth time, with pop provocateur Slayyyter making her SNL musical-guest debut. It's the second-to-last episode of the year before Timothée Chalamet and Charli XCX close out 2026 next Saturday. Easy, breezy late-night to cap the day.",
+      "say": "Robert De Niro's hosting SNL tonight — always curious to see how the serious-actor types handle live comedy. You still catch SNL live, or just watch the sketches the next morning like everyone else?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Season 52 hosts & musical guests (HollywoodLife)", "url": "https://hollywoodlife.com/2026/12/05/saturday-night-live-2026-hosts-season-52/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎭",
+      "tag": "Culture · Film",
+      "headline": "Andrew Scott's 'Elsinore' is the awards-season movie people are weeping over",
+      "body": "If you want a grown-up night at the movies, 'Elsinore' is the one quietly racking up rave reviews (91% on Rotten Tomatoes) as it widens into more theaters this month. Andrew Scott — the 'Hot Priest' from Fleabag — plays real-life actor Ian Charleson, who played Hamlet at London's National Theatre while dying of AIDS in 1991, with Olivia Colman as his doctor. People are calling it a gut-punch and a genuine Oscar contender for Scott.",
+      "say": "There's a movie called Elsinore getting incredible reviews — Andrew Scott, the priest from Fleabag, in what everyone says is a real tearjerker and a big awards contender. Nice change of pace from all the superhero stuff. You get out to the movies much?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Trailer & story (The A.V. Club)", "url": "https://www.avclub.com/elsinore-trailer-andrew-scott" }
+      ]
+    }
+  ]
+}
