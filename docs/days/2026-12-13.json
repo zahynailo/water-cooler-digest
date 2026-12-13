@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-13",
+  "label": "Sunday, December 13, 2026",
+  "items": [
+    {
+      "cat": "esports",
+      "emoji": "🔫",
+      "tag": "Esports · CS2 Major",
+      "headline": "FURIA pull it off — Brazil's team win their first-ever CS2 Major",
+      "body": "Counter-Strike crowned a new king in Singapore: FURIA beat Natus Vincere 3-1 in the grand final to win the PGL Major — the first Major title in the Brazilian org's history, sealed in front of a packed, roaring Singapore Indoor Stadium. Veteran legend FalleN picked up his third career Major, young AWPer 'molodoy' was named MVP, and the final pulled in a staggering 2.3 million-plus viewers. After NAVI looked like the favorites all weekend, FURIA stole the show.",
+      "say": "That huge Counter-Strike Major wrapped up overnight — FURIA, the Brazilian team, won their first one ever, beating NAVI 3-1. The crowd in Singapore looked electric. You play any CS, or just follow the pro scene?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "FURIA crowned champions — recap (HLTV)", "url": "https://www.hltv.org/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "Six goals at the Etihad — Man City and Chelsea slug out a 3-3 draw",
+      "body": "The pick of Saturday's Premier League went the distance: Manchester City and Chelsea traded blows in a wild 3-3 draw, two heavyweights splitting the points in a game that had a bit of everything. Over at Anfield, Liverpool were frustrated in a 0-0 stalemate with Leeds. Neither result does much to dent runaway leaders Arsenal — but a 3-3 is always a good time.",
+      "say": "Man City and Chelsea played out a 3-3 thriller yesterday — six goals, proper end-to-end stuff. Perfect late-morning, coffee-in-hand game over here. You ever get into the Premier League?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Results & table (Premier League)", "url": "https://www.premierleague.com/results" }
+      ]
+    },
+    {
+      "cat": "us",
+      "emoji": "⚽",
+      "tag": "Soccer · MLS Cup",
+      "headline": "It's set — Whitecaps vs. Revs for MLS Cup after two 2-0 shutouts",
+      "body": "American soccer has its final: both conference championships ended 2-0 on Saturday. Out West, the top-seeded Vancouver Whitecaps beat St. Louis CITY 2-0 behind a Brian White brace in front of 50,000 indoors at BC Place; in the East, the New England Revolution handled Charlotte FC 2-0 at Gillette Stadium. That sets up Vancouver hosting New England for MLS Cup this Friday (Dec. 18) — with the Revs still chasing a first-ever title.",
+      "say": "The MLS Cup final is locked in — Vancouver vs. New England this Friday, both conference finals ended 2-0. Nice little underdog angle with the Revs chasing their first title ever. You follow any MLS, or strictly the European stuff?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "New England reach the final — recap (ESPN)", "url": "https://www.espn.com/soccer/story/_/id/50765445/new-england-revolution-charlotte-fc-mls-eastern-conference-final" }
+      ]
+    },
+    {
+      "cat": "mma",
+      "emoji": "🥋",
+      "tag": "UFC · UFC 335",
+      "headline": "58 seconds — Diego Lopes starches Oliveira, and Poatan KOs again",
+      "body": "A brutal, blink-and-you-missed-it night in Vegas: Diego Lopes knocked out Charles Oliveira just 58 seconds into the first round to rip away the 'BMF' belt in his lightweight debut — one clean left hook and 'Do Bronx' was out cold. In the co-main, Alex 'Poatan' Pereira knocked out the enormous Sergei Pavlovich in the second round for his first win as a heavyweight, meaning he's now dangerous in a third weight class. Both men on the biggest fight of the weekend ended it with their fists.",
+      "say": "UFC 335 was nuts — Diego Lopes knocked out Oliveira in under a minute for the 'BMF' belt, then Pereira KO'd a heavyweight for fun. Those two just do not miss. You more of a UFC guy or a boxing guy?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Main card results (UFC.com)", "url": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🏆",
+      "tag": "College Football · Heisman",
+      "headline": "A receiver wins the Heisman — Ohio State's Jeremiah Smith takes it",
+      "body": "The rare non-quarterback got the hardware: Ohio State wideout Jeremiah Smith won the 2026 Heisman Trophy on Saturday night, becoming just the handful-th receiver ever to do it and the Buckeyes' first winner since Troy Smith back in 2006. The junior led the nation with 20 touchdown catches, and he ran away with the vote (618 first-place votes) over three quarterbacks. A genuinely special player everyone saw coming.",
+      "say": "A wide receiver won the Heisman last night — Ohio State's Jeremiah Smith — which almost never happens; it's basically always a quarterback. The kid's a freak. You follow the college game at all?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Jeremiah Smith wins the Heisman (Heisman.com)", "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Sunday Night",
+      "headline": "Josh Allen heads for the frozen tundra — Bills at Packers tonight",
+      "body": "The marquee game of Week 14 closes the night: Josh Allen and the 10-2 Bills roll into Lambeau Field to face Jordan Love's Packers (8:20 ET, NBC). Green Bay (7-5) is scrapping in a three-way tie for the final NFC wild-card spot, so there's real juice here — plus Lambeau in December is about as good as football atmosphere gets.",
+      "say": "Bills at the Packers tonight on Sunday Night Football — Josh Allen at a snowy Lambeau is always fun, and Green Bay's fighting for a playoff spot. You watching any football today?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Primetime Week 14 preview (Packers.com)", "url": "https://www.packers.com/news/packers-host-bills-in-primetime-week-14-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎄",
+      "tag": "Culture · Music",
+      "headline": "Queen of Christmas, again — Mariah is back at No. 1",
+      "body": "Right on cue: Mariah Carey's 'All I Want for Christmas Is You' has returned to the top of the Billboard Hot 100, pushing aside Ella Langley's 'Choosin' Texas.' It's the song's 23rd total week at No. 1 and gives Mariah a chart-topper in an unmatched eighth separate holiday season. Thirty-plus years on, the snow globe just keeps spinning.",
+      "say": "Mariah's 'All I Want for Christmas' is back at number one again — 23 weeks at the top now, and no other song's ever ruled the holidays this many years. It's basically law at this point. You a Christmas-music-in-December person, or does it drive you nuts?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Mariah Carey — All I Want for Christmas Is You (Official Video)", "url": "https://www.youtube.com/watch?v=yXQViqx6GMY" },
+        { "kind": "web", "text": "Back to No. 1 for a 23rd week (Variety)", "url": "https://variety.com/2026/music/news/mariah-carey-all-i-want-for-christmas-returns-no-1-chart-1236967908/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "📺",
+      "tag": "Culture · TV",
+      "headline": "Mick Jagger in drag on SNL — De Niro's nativity sketch steals the night",
+      "body": "A genuine surprise on Saturday Night Live: Robert De Niro hosted (for the fourth time), and in the closing nativity sketch Mick Jagger turned up completely unannounced — in drag, as the Virgin Mary's mother, opposite De Niro as her grumbling father. NBC had only billed De Niro and musical guest Slayyyter, so the 80-something Rolling Stone's cameo had the studio losing it. The clips were everywhere by Sunday morning.",
+      "say": "Did you see Mick Jagger crashed SNL last night? Showed up in drag as the Virgin Mary's mom in a nativity sketch with De Niro — nobody saw it coming. Still pulling surprises at his age. You still catch SNL, or just the clips the next day?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Jagger's surprise cameo (Billboard)", "url": "https://www.billboard.com/culture/tv-film/mick-jagger-snl-cameo-robert-de-niro-nativity-sketch-1236404996/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎹",
+      "tag": "Culture · Music",
+      "headline": "Billy Joel cracks open the vault — 'Turnstiles' turns 50 with 54 unheard tracks",
+      "body": "One for the dads and the diehards: Billy Joel's 1976 classic 'Turnstiles' — home of 'New York State of Mind' — just got a sprawling 50th-anniversary box set, released this week. It's a 4-CD-plus-Blu-ray package with 67 audio tracks, 54 of them never released before, including a totally unheard song called 'Oklahoma' and a full vintage concert film. A proper deep dive for anyone who grew up on the Piano Man.",
+      "say": "They just put out a huge 50th-anniversary box set of Billy Joel's 'Turnstiles' — the 'New York State of Mind' album — with like 54 songs nobody's ever heard. Kind of amazing there's that much in the vault. You a Billy Joel guy at all?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt", "text": "Billy Joel — New York State of Mind (Official Audio)", "url": "https://www.youtube.com/watch?v=F5LkGKJDc3Q" },
+        { "kind": "web", "text": "About the 50th-anniversary set (Official Charts)", "url": "https://www.officialcharts.com/chart-news/billy-joel-turnstiles-50th-anniversary-release-preorder-release-date-unreleased-songs/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎬",
+      "tag": "Culture · Film",
+      "headline": "Spectacular, spectacular — 'Moulin Rouge!' is back on the big screen at 25",
+      "body": "Baz Luhrmann's dizzying 2001 jukebox musical is back in US theaters this weekend for its 25th anniversary, courtesy of Fathom and 20th Century Studios — each screening even opening with a new recorded hello from Luhrmann himself. Nicole Kidman, Ewan McGregor, 'Lady Marmalade,' the whole glittery fever dream, on the big screen again. Today (Sunday) is the last of the two anniversary days.",
+      "say": "Moulin Rouge is back in theaters this weekend for its 25th anniversary — hard to believe it's that old. Such a gorgeous, over-the-top movie on a big screen. You ever see it, or is the musical thing not for you?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Moulin Rouge! (2001) — Trailer (Rotten Tomatoes Classic Trailers)", "url": "https://www.youtube.com/watch?v=LVLjp3_MQIw" },
+        { "kind": "web", "text": "25th-anniversary screenings (Fathom)", "url": "https://www.fathomentertainment.com/news/13589-2/" }
+      ]
+    }
+  ]
+}
