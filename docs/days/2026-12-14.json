@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-14",
+  "label": "Monday, December 14, 2026",
+  "items": [
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Sunday Night",
+      "headline": "Josh Allen puts on the cape — Bills rally from 17 down to stun the Packers 40-37",
+      "body": "The marquee Sunday-nighter turned into an instant classic at a snowy Lambeau: the Bills were down 30-13 in the third quarter and looked cooked, then Josh Allen went supernova — five total touchdowns, capped by a 1-yard sneak with 21 seconds left — to drag Buffalo all the way back for a 40-37 win. The Bills move to 11-2; Green Bay drops to 7-6 and takes a gut-punch in the NFC playoff scramble.",
+      "say": "Did you catch the Bills last night? They were down 17 at Lambeau and Josh Allen just refused to lose — five touchdowns and a sneak with 21 seconds left to win 40-37. The guy's a cheat code. You watch any of the Sunday nighter?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Bills 40, Packers 37 — recap & highlights (BuffaloBills.com)", "url": "https://www.buffalobills.com/news/bills-40-packers-37-final-score-recap-highlights" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Highlight",
+      "headline": "Wemby does everything — 46 points and a 24-point comeback to beat the Clippers",
+      "body": "Victor Wembanyama had maybe his best game yet: 46 points, 15 rebounds, 8 assists, 3 steals and 3 blocks as the Spurs clawed back from 24 down to beat the Clippers 111-106 in overtime — and he scored or assisted on all 14 of San Antonio's overtime points. The 7-foot-4 Frenchman is turning into appointment television. (Elsewhere, Jayson Tatum's 36 made it five straight wins for Boston.)",
+      "say": "Wembanyama dropped 46 last night and basically won the game by himself — the Spurs were down 24 and he brought them all the way back in overtime. That kid is unreal to watch. You been keeping up with the NBA this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Sunday's top performances (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-14-2026" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · La Liga",
+      "headline": "Goals galore in Spain — Real Madrid hammer Osasuna 5-0, Barça win 6-0",
+      "body": "A big goal-fest weekend in La Liga: Real Madrid thumped Osasuna 5-0 at the Bernabéu (Mbappé on the scoresheet again), one day after league-leading Barcelona ran up a 6-0 win of their own at Málaga. The two Spanish giants keep trading haymakers at the top of the table — Barça out in front, Madrid refusing to let the title race drift away.",
+      "say": "Both big Spanish clubs went nuts this weekend — Real Madrid won 5-0 and Barcelona won 6-0. Mbappé scored again for Madrid. That league's basically a two-horse race at this point. You ever get into the La Liga stuff, or more Premier League?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Real Madrid 5-0 Osasuna — report (Soccer Laduma)", "url": "https://www.soccerladuma.co.za/international/la-liga/laliga-report-real-madrid-v-osasuna-13-december-2026" }
+      ]
+    },
+    {
+      "cat": "darts",
+      "emoji": "🎯",
+      "tag": "Darts · World Championship",
+      "headline": "Christmas at the Palace — the World Darts Championship is back, and Littler's chasing a three-peat",
+      "body": "One of the great weird holiday traditions is underway: the PDC World Darts Championship is on at London's Alexandra Palace — beer, fancy dress, and 180s until January 3. Teen phenom Luke Littler opened his bid for a third straight title with a routine 3-0 win, and for the first time the whole circus is being staged in Ally Pally's bigger Great Hall. It's gloriously silly and weirdly riveting telly.",
+      "say": "The darts is back on at Ally Pally — you know, the big rowdy Christmas tournament in London where everyone's in costume. The 19-year-old, Luke Littler, is going for a third title in a row. It's oddly addictive to watch. You ever stumble onto it?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Littler eases past Kist as the Worlds get underway (Flashscore)", "url": "https://www.flashscore.com/news/littler-eases-past-kist-as-world-darts-championship-gets-underway/E916PPzB/" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Sunday",
+      "headline": "Happy birthday to him — Tarasenko wins it on his 35th as the Lightning light up St. Louis",
+      "body": "Fun Sunday on the ice: Vladimir Tarasenko broke a third-period tie on his 35th birthday to lift the Rangers past Columbus 2-1. Over in Tampa, Brayden Point stuffed the sheet with two goals and two assists in a 7-2 romp over the Blues that snapped the Lightning's four-game skid, and Carolina made it four wins in a row by handling the Bruins 4-1.",
+      "say": "Tarasenko scored the game-winner on his own 35th birthday last night — nice little moment. And the Lightning hung seven on St. Louis. You follow any hockey, or is it off your radar?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Rangers 2-1 Blue Jackets — recap (ESPN)", "url": "https://www.espn.com/nhl/recap?gameId=401892923" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎬",
+      "tag": "Culture · Film",
+      "headline": "A surprise at the box office — nativity thriller 'Zero A.D.' takes No. 1",
+      "body": "The quiet pre-holiday weekend had an unexpected winner: Angel Studios' 'Zero A.D.: The Birth of Christ' opened at No. 1 with around $14 million, knocking 'The Hunger Games' off the top. It's the Christmas story told as a tense thriller — Jim Caviezel plays a paranoid King Herod hunting the newborn — from 'Sound of Freedom' studio Angel. A sleeper hit right before the Dune/Avengers blitz next weekend.",
+      "say": "A movie I'd never heard of just topped the box office — 'Zero A.D.,' a thriller version of the nativity story with Jim Caviezel as King Herod. Wild that it beat Hunger Games. You seen anything in theaters lately, or waiting for the big ones next week?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Zero A.D.: The Birth of Christ — Official Trailer (Angel Studios)", "url": "https://www.youtube.com/watch?v=lRF1Etsd4wo" },
+        { "kind": "web", "text": "'Zero A.D.' lands No. 1 (TheWrap)", "url": "https://www.thewrap.com/creative-content/movies/zero-a-d-saturday-box-office/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎤",
+      "tag": "Culture · Music",
+      "headline": "Usher is back — 'On Me' is his first solo single of the year",
+      "body": "One for New Music Friday: Usher dropped 'On Me,' his first solo single of 2026, with a slick cinematic video starring actress Jodie Turner-Smith. It's smooth, grown-and-sexy R&B — exactly the lane Usher owns — and a nice reminder he's still one of the most bankable live performers out there after that Super Bowl run.",
+      "say": "Usher put out a new single Friday — 'On Me,' his first solo one all year, with a whole mini-movie video. Classic smooth Usher. You an Usher guy at all, or did the Super Bowl halftime remind everyone how many hits he's got?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "yt", "text": "USHER — On Me (Official Music Video)", "url": "https://www.youtube.com/watch?v=opKbWjsSgNU" },
+        { "kind": "web", "text": "New Music Friday, Dec 11 (Official Charts)", "url": "https://www.officialcharts.com/chart-news/new-music-friday-songs-singles-albums-11-december-2026/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "⚡",
+      "tag": "Culture · TV",
+      "headline": "'Percy Jackson' sticks the landing — a 100%-rated Season 3 finale",
+      "body": "Disney+'s 'Percy Jackson and the Olympians' wrapped a genuinely acclaimed third season on Thursday (the whole run sits at a rare 100% on Rotten Tomatoes). The finale frees the goddess Artemis, springs the villain Kronos loose, and drops Percy straight into the Labyrinth — a cliffhanger clearly teasing a fourth season. Cozy, big-hearted fantasy that's become a quiet family favorite.",
+      "say": "The new Percy Jackson season just finished on Disney+ and it's apparently getting perfect reviews — people really love this one. Great cozy family-watch if you've got kids. You ever read those books growing up, or watch the show?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Season 3 finale, explained (Tom's Guide)", "url": "https://tomsguide.com/entertainment/disney-plus/percy-jackson-season-3-ending-explained-what-it-means-for-season-4-and-how-it-sets-up-the-battle-of-the-labyrinth" }
+      ]
+    }
+  ]
+}
