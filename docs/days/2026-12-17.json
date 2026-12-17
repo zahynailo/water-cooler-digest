@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-17",
+  "label": "Thursday, December 17, 2026",
+  "items": [
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Highlight",
+      "headline": "31 in the first quarter — Luka's record opening frame sinks the Wolves",
+      "body": "Must-see stuff in L.A.: Luka Dončić poured in 31 points in the FIRST QUARTER — a Lakers franchise record for any quarter — on his way to 42 with eight threes, and the Lakers held on 121-118 over Minnesota. The finish was pure chaos too: Walker Kessler swatted LaMelo Ball's game-tying three attempt at the buzzer to slam the door. One of those nights where one guy just decides the game is his.",
+      "say": "Did you see Luka last night? Dropped 31 in the first quarter alone — a Lakers record — and then they needed a block at the buzzer to beat Minnesota. The guy's just operating on a different level. You keeping up with the NBA this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Wednesday's top performances (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-17-2026" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "👑",
+      "tag": "NBA · Talking Point",
+      "headline": "Cooper Flagg is one game from a LeBron record — before he even turns 20",
+      "body": "The rookie keeps rewriting the history books: Cooper Flagg went for 35 points, 13 assists and 7 rebounds in Dallas' 124-118 win over Brooklyn, and it was his 19th career 30-point game before turning 20 — one shy of LeBron James' all-time record of 20. He won't be 20 until later this month, so the record is basically a formality at this point. A genuine generational talent you can tell your kids you watched from Day 1.",
+      "say": "That rookie Cooper Flagg is about to pass a LeBron record — most 30-point games before turning 20 — and he's not even 20 yet. Had a 35-and-13 last night. Feels like we're watching the start of something. You seen him play at all?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Flagg's big night & league recap (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-17-2026" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Carabao Cup",
+      "headline": "Liverpool and Palace are through — the League Cup final four is set",
+      "body": "Both quarterfinals went the holders' way overnight: Liverpool beat Bournemouth 4-2 at Anfield with teenager Víctor Muñoz grabbing a brace, while Crystal Palace edged Sunderland 1-0 at Selhurst Park on a long-range Quinten Timber screamer. They join Manchester City in the semifinals, with the draw for the last four coming today. Midweek cup football did its job.",
+      "say": "Liverpool and Crystal Palace both won their League Cup quarterfinals — a kid named Muñoz got two for Liverpool, and Palace won it on an absolute worldie from distance. Those midweek cup games are great. You ever get into the English stuff?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Liverpool 4-2 Bournemouth — report (Sky Sports)", "url": "https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "The Premier League is back this weekend — Liverpool host Spurs",
+      "body": "After the midweek cup detour, the league returns, and the pick of the weekend is Liverpool vs. Tottenham at Anfield on Saturday evening. Runaway leaders Arsenal are in action too, with the rest of the table scrapping to keep pace behind them. Perfect weekend-morning, coffee-in-hand football over here in the States.",
+      "say": "Liverpool–Tottenham at Anfield on Saturday is the one I'm circling this weekend. Arsenal have kind of run away with the league, so everyone else is just chasing. You ever watch any of the Premier League, or more of a once-in-a-while thing?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "This weekend's fixtures (Premier League)", "url": "https://www.premierleague.com/fixtures" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🦸",
+      "tag": "Culture · Film",
+      "headline": "The reviews are in for 'Avengers: Doomsday' — and critics are split",
+      "body": "The biggest movie of the year finally screened for critics ahead of its Friday (Dec. 18) opening, and the verdict is… divided. Some are calling it the darkest, most ambitious Marvel film yet, with near-universal praise for Robert Downey Jr.'s turn as the villain Doctor Doom; others knock it for a cluttered plot and a slow first hour of setup. Either way, it's the ticket everyone's arguing about — and it opens head-to-head with 'Dune: Part Three.'",
+      "say": "The Avengers reviews dropped and people are totally split — some say it's Marvel's best, some say it's a mess, but everyone agrees Robert Downey Jr. as the villain is incredible. It's out Friday, same day as the new Dune. You planning to see it, or waiting for the dust to settle?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Avengers: Doomsday — Final Trailer (Marvel)", "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8" },
+        { "kind": "web", "text": "First reactions round-up (SlashFilm)", "url": "https://www.slashfilm.com/2346324/avengers-doomsday-first-reactions/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🥐",
+      "tag": "Culture · TV",
+      "headline": "'Emily in Paris' is signing off — the final season drops Christmas Eve",
+      "body": "The comfort-watch of comfort-watches is wrapping up: the sixth and final season of Netflix's 'Emily in Paris' arrives Dec. 24, with all 10 episodes landing at once. The trailer sends Emily off to Greece and Monaco (and a reunion with Gabriel) before the story circles back to Paris one last time. Perfect cozy, low-stakes holiday binge if you've got a quiet day between the chaos.",
+      "say": "The last-ever season of Emily in Paris drops on Christmas Eve — they ship her off to Greece this time. It's the ultimate turn-your-brain-off holiday binge. You ever watch that one, or is it more of a 'my partner has it on' situation?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Emily in Paris: The Final Season — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=1pYYKv9bjLs" },
+        { "kind": "web", "text": "Why it's ending & what to expect (Netflix Tudum)", "url": "https://www.netflix.com/tudum/articles/emily-in-paris-ending-season-6-final" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🥶",
+      "tag": "Culture · Music",
+      "headline": "The last New Music Friday of 2026 — Jeezy and Metro Boomin team up",
+      "body": "One more drop before the year's out: Atlanta's Jeezy and super-producer Metro Boomin surprise-announced a joint project, 'Abominable,' arriving Friday (Dec. 18) with Metro reportedly executive-producing the whole thing. It's a buzzy pairing of a trap OG with the guy behind half the biggest records of the last few years — a nice snowy-day soundtrack to close out the year.",
+      "say": "Jeezy and Metro Boomin dropped a surprise project out of nowhere, coming Friday — called 'Abominable,' which is a perfect December title. Metro's been behind so many hits lately. You into any of that, or more of a classic-rock-in-the-car guy?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "web", "text": "Jeezy & Metro announce 'Abominable' (HotNewHipHop)", "url": "https://www.hotnewhiphop.com/1018321-jeezy-metro-boomin-mixtape-release-date" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🔔",
+      "tag": "Culture · Film",
+      "headline": "'It's a Wonderful Life' is back on the big screen for its 80th",
+      "body": "A lovely bit of counter-programming to the blockbuster blitz: the Frank Capra classic 'It's a Wonderful Life' returns to theaters nationwide in a restored 4K print for its 80th anniversary, running Dec. 18 through the 26th with an intro from film historian Leonard Maltin. George Bailey, Bedford Falls, 'every time a bell rings…' — the whole thing, the way it was meant to be seen. A genuinely warm night out in the middle of the holidays.",
+      "say": "They're putting 'It's a Wonderful Life' back in theaters for its 80th anniversary — all cleaned up in 4K. Kind of a perfect thing to go see this time of year. You a 'watch it every Christmas' person, or have you somehow never seen it?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "80th-anniversary screenings (Fathom)", "url": "https://www.fathomentertainment.com/releases/its-a-wonderful-life-80th-anniversary" }
+      ]
+    }
+  ]
+}
