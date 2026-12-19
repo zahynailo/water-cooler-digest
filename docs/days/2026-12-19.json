@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-19",
+  "label": "Saturday, December 19, 2026",
+  "items": [
+    {
+      "cat": "us",
+      "emoji": "⚽",
+      "tag": "Soccer · MLS Cup",
+      "headline": "Champions at last — Vancouver win their first-ever MLS Cup",
+      "body": "After losing the final a year ago, the Vancouver Whitecaps got it right: they beat the New England Revolution 1-0 at a packed BC Place on Friday night to win the first MLS Cup in franchise history. Uruguayan defender Mathías Laborda scored the lone goal and was named Final MVP, and Matt Turner made nine saves in a losing cause for New England — whose heartbreak deepens, as it's now the sixth straight MLS Cup final the Revs have lost.",
+      "say": "Vancouver won their first-ever MLS Cup last night — 1-0 over New England, who have now lost six finals in a row, which is just brutal. A defender scored the winner and took MVP. You follow any MLS, or strictly the European stuff?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Vancouver win first MLS Cup, 1-0 (ESPN)", "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🏆",
+      "tag": "College Football · Playoff",
+      "headline": "Upset in Provo — BYU bounces the defending champs, and the tripleheader's tonight",
+      "body": "The College Football Playoff opened with a shocker: No. 8 BYU beat defending national champion Indiana 31-21 in Provo, with quarterback Bear Bachmeier throwing three touchdowns and running for 73 more yards to send the Hoosiers home. The Cougars advance to face top-seeded Georgia in the Peach Bowl. And the fun's not done — three more first-round games go today: Iowa at Tennessee, Boise State at Texas, and Texas Tech at Miami, all at the higher seeds' home stadiums.",
+      "say": "BYU knocked off the defending champs, Indiana, in the playoff opener last night — big upset. And there's three more playoff games today on campus sites, so the crowds'll be nuts. You following the college game at all, or strictly the pros?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "BYU 31-21 Indiana — final (ESPN)", "url": "https://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu" },
+        { "kind": "web", "text": "First-round bracket & today's games (NBC Sports)", "url": "https://www.nbcsportsbayarea.com/news/sports/ncaaf/cfp-bracket-schedule-first-round-2026" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Highlight",
+      "headline": "Career night — Jalen Suggs drops 45 to sink the Nets",
+      "body": "A breakout stat line out of Orlando: Jalen Suggs poured in a career-high 45 points (to go with 7 rebounds and 7 assists) as the Magic held off Brooklyn 101-97, fending off a late Julius Randle-led rally. Suggs is best known for his defense and that famous college buzzer-beater, so a 45-point explosion is the kind of night that turns a role player into the talk of the league for a morning.",
+      "say": "Jalen Suggs went for a career-high 45 last night to beat the Nets — and he's a guy people think of as a defender first. Always fun when someone just has that one unreal night. You been keeping up with the NBA this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Friday's top performances (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-19-2026" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🎯",
+      "tag": "NBA · Talking Point",
+      "headline": "Boston can't miss — a franchise-record 28 threes and an eighth straight win",
+      "body": "The Celtics are rolling and they're doing it from deep: Boston drained 28 three-pointers (on 57 attempts, 49%) in a 144-129 win over Utah — a franchise record and the most threes by any team this season. Jayson Tatum stuffed the sheet with 35 points, 11 assists and seven of his own threes. It's eight wins in a row now for the defending-East-contenders, who look locked in heading into the holidays.",
+      "say": "The Celtics hit 28 threes in one game last night — a franchise record — and have now won eight straight. The whole league's basically a three-point contest now. You a basketball guy, or does all the chucking from deep kind of wear you out?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Friday's recap & leaders (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-19-2026" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Talking Point",
+      "headline": "A two-horse race up top — Carolina and Edmonton pulling away",
+      "body": "The NHL has two clear front-runners as the holidays hit: the Carolina Hurricanes sit atop the entire league, one point ahead of Connor McDavid's Edmonton Oilers, who keep humming out West. McDavid has been his usual unfair self — he's riding a 13-game point streak — and linemate Leon Draisaitl has already stacked up 31 goals. Two very different teams, both looking like legit Cup threats before anyone's even hung the stockings.",
+      "say": "The Hurricanes and McDavid's Oilers have kind of separated themselves at the top of the NHL — and McDavid's on a 13-game point streak, because of course he is. You follow any hockey, or is it off your radar?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Oilers roll as McDavid extends his streak (NHL.com)", "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🦸",
+      "tag": "Culture · Film",
+      "headline": "'Avengers: Doomsday' smashes the record books on day one",
+      "body": "The 'Dunesday' showdown is living up to the hype. 'Avengers: Doomsday' kicked off with a record $75 million in Thursday previews and then pulled in an estimated $175 million-plus on its opening Friday — and analysts have it chasing the biggest opening weekend in history, aiming to top the $360 million mark set earlier this year. Reviews have been mixed (it's actually the lowest-scored Marvel movie on Rotten Tomatoes), but audiences are showing up anyway, and 'Dune: Part Three' is putting up big numbers right alongside it.",
+      "say": "The new Avengers already broke the record for the biggest opening day ever — like $175 million on Friday — even though the reviews are kind of all over the place. Wild how people still show up. You get out to see it yet, or team Dune?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Avengers: Doomsday — Final Trailer (Marvel)", "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8" },
+        { "kind": "web", "text": "Reviews aren't denting the opening (CNBC)", "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🕵️",
+      "tag": "Culture · Film",
+      "headline": "Brad Bird's 30-years-in-the-making 'Ray Gunn' lands on Netflix",
+      "body": "If the superhero crowds aren't your thing, here's a gorgeous alternative: 'Ray Gunn,' a hand-crafted animated sci-fi noir from 'The Incredibles' and 'Iron Giant' director Brad Bird, just dropped on Netflix (it had a limited 70mm theatrical run first). Sam Rockwell voices a 1930s-style private eye and Scarlett Johansson co-stars in a retro-futuristic murder mystery Bird has been trying to make for literally decades. Critics are calling it a stylish, grown-up treat.",
+      "say": "There's a new animated movie on Netflix called Ray Gunn — it's from the guy who did The Incredibles, a whole retro sci-fi detective thing he's been trying to make for 30 years. Looks really cool and a bit more grown-up. You watch much animation, or is that strictly a kids-in-the-house thing?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Ray Gunn — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=VL-xjzQFWsY" },
+        { "kind": "web", "text": "Inside Brad Bird's noir (Netflix Tudum)", "url": "https://www.netflix.com/tudum/articles/ray-gunn-trailer" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎄",
+      "tag": "Culture · Music",
+      "headline": "The great British tradition is back — the race for Christmas No. 1 is on",
+      "body": "One of the UK's funnest holiday rituals kicked off this week: the chart window for the coveted Christmas No. 1 single runs Friday through Christmas Eve, with the winner crowned on Christmas Day. As usual, the bookies' favorite is a golden oldie — Wham!'s 'Last Christmas' is odds-on to do it again — with Sam Fender (off his John Lewis-advert cover), Elton John and others trying to crash the party. It's pop nostalgia as a national sport.",
+      "say": "The Brits do this whole betting thing over which song gets the Christmas No. 1 — and the favorite is Wham!'s 'Last Christmas,' a song from the '80s. I kind of love that it's basically a tradition now. You a Christmas-music person, or does it wear you out by now?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Wham! — Last Christmas (Official Video)", "url": "https://www.youtube.com/watch?v=E8gmARGvPlI" },
+        { "kind": "web", "text": "The 2026 contenders (Official Charts)", "url": "https://www.officialcharts.com/chart-news/christmas-number-1-2026-contenders/" }
+      ]
+    }
+  ]
+}
