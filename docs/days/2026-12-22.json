@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-22",
+  "label": "Tuesday, December 22, 2026",
+  "items": [
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Milestone",
+      "headline": "Klay joins the 3,000 club — only Steph and Harden got there first",
+      "body": "A cool bit of history in Miami: Klay Thompson drilled the 3,000th three-pointer of his career to tie the game late, and the Heat held on to beat the Bulls 128-122 for a franchise-best 13th straight home win. He's just the third player in NBA history to reach 3,000 made threes, joining Steph Curry and James Harden. Norman Powell poured in 40 in a losing effort for Chicago, while Giannis Antetokounmpo and Bam Adebayo each had 24 for Miami.",
+      "say": "Klay Thompson just became the third player ever to hit 3,000 threes in his career — only Steph and Harden are ahead of him. Kind of wild how much the game's changed around the three-pointer. You watch much NBA, or more of a playoffs guy?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Monday's top performances (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-22-2026" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Week 15",
+      "headline": "Lions grab the NFC North by the throat — 27-24 over the Vikings",
+      "body": "Detroit went into Minnesota and left in first place: Jahmyr Gibbs ran for 133 yards and two touchdowns, D.J. Reed took an interception 32 yards the other way for a score, and the Lions sealed it when Andre Cisco picked off a pressured Kirk Cousins late. The 27-24 win completes a season sweep and hands Detroit the tiebreaker in a genuinely tight division race with the Vikings now sitting at 10-4.",
+      "say": "Lions beat the Vikings 27-24 on Sunday to basically take over the NFC North — Gibbs ran all over them and their D closed it out with a pick. That division's a dogfight this year. You watching any football down the stretch?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Lions 27-24 Vikings — recap (StatChasers)", "url": "https://statchasers.com/nfl/game-recap/lions-vs-vikings-week-15-recap-2026/" },
+        { "kind": "web", "text": "Detroit tie atop the NFC North (Archyde)", "url": "https://www.archyde.com/lions-defeat-vikings-27-24-tie-nfc-north-lead/" }
+      ]
+    },
+    {
+      "cat": "boxing",
+      "emoji": "🥊",
+      "tag": "Boxing · Welterweight",
+      "headline": "Devin Haney bosses it in San Francisco — now a unified welterweight champ",
+      "body": "Devin Haney put on a one-sided clinic at San Francisco's Chase Center over the weekend, dropping Liam Paro and cruising to a unanimous-decision win to unify the WBO and IBF welterweight titles. It's another belt-collecting night for one of boxing's slickest technicians, and it tees up some genuinely big-money fights at 147 pounds in the new year.",
+      "say": "Devin Haney unified two welterweight titles over the weekend — kind of ran circles around the other guy and barely got touched. You follow boxing at all, or only when there's a mega-fight?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Haney vs Paro — results & highlights (Sports Illustrated)", "url": "https://si.com/fannation/boxing/devin-haney-vs-liam-paro-results-and-highlights" }
+      ]
+    },
+    {
+      "cat": "esports",
+      "emoji": "🎮",
+      "tag": "Esports · CS2 Major",
+      "headline": "Brazil's back on top of Counter-Strike — FURIA win their first Major",
+      "body": "It took a decade, but Brazil is a Counter-Strike champion again: FURIA beat Natus Vincere (NAVI) 3-1 in the PGL Singapore Major grand final to lift their first-ever Major trophy — and hand homegrown legend Gabriel 'FalleN' Toledo his third career Major, his first in over ten years. They ran the whole tournament unbeaten, and the final peaked above two million concurrent viewers.",
+      "say": "The big Counter-Strike Major just wrapped and a Brazilian team, FURIA, won it — their first ever, and their veteran captain FalleN got his first title in like a decade. The CS scene's been electric lately. You ever get into esports, or is that firmly the kids' thing?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "FURIA beat NAVI 3-1 for the Major (Dot Esports)", "url": "https://dotesports.com/counter-strike/news/furia-win-pgl-cs2-major-singapore-2026" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "The Boxing Day tradition is back — seven Premier League games on Dec. 26",
+      "body": "After a stripped-back schedule last year (famously just a single match), English football's beloved Boxing Day tradition returns in full: seven Premier League games across December 26, with Liverpool, Tottenham, Aston Villa, Brighton and more all in action. A full slate of football the day after Christmas, while everyone's working through the leftovers, is one of the sport's great institutions.",
+      "say": "The Brits play a full round of soccer the day after Christmas — 'Boxing Day football' — and it's back up to seven games this year after basically skipping it last time. Perfect thing to have on while you pick at leftovers. You ever get into the Premier League?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Seven Boxing Day matches confirmed (Premier League)", "url": "https://www.premierleague.com/en/news/4713230" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🎄",
+      "tag": "NBA · Christmas Day",
+      "headline": "NBA Christmas is loaded — a Finals rematch and LeBron's L.A. homecoming",
+      "body": "The league's Christmas Day showcase is a good one this year. It tips off with a Finals rematch — the Spurs at the Knicks at Madison Square Garden — rolls through Heat-Celtics, and features LeBron James returning to Los Angeles, this time in a 76ers jersey to face his old team. Shai Gilgeous-Alexander's Thunder and a Nuggets-Warriors nightcap round out the five-game marathon on ABC.",
+      "say": "The NBA's Christmas Day slate looks fun this year — there's a Finals rematch, and LeBron goes back to L.A. to play the Lakers, except now he's on the Sixers. Hoops on Christmas is the perfect background noise. You do the NBA-on-Christmas thing, or is that day strictly family?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "2026 NBA Christmas Day schedule (CBS Sports)", "url": "https://www.cbssports.com/nba/news/2026-nba-christmas-day-schedule-rankings/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🕹️",
+      "tag": "Culture · Gaming",
+      "headline": "Game of the Year, obviously — GTA VI sweeps The Game Awards",
+      "body": "To nobody's surprise, Grand Theft Auto VI ran away with Game of the Year at The Game Awards, hauling in eight trophies on the night — Rockstar's first-ever GOTY win. After launching to an absolute frenzy last month, the long, LONG-awaited return to Vice City is officially the most decorated game of the year, losing only Best Art Direction (to, of all things, a re-release of a Zelda classic).",
+      "say": "GTA 6 cleaned up at the big Game Awards — won Game of the Year and like eight others. People waited over a decade for that game. You play at all, or has the console become strictly the kids' domain in your house?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Grand Theft Auto VI — Trailer 1 (Rockstar Games)", "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0" },
+        { "kind": "web", "text": "GTA VI wins GOTY & 7 more (Video Games Chronicle)", "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎤",
+      "tag": "Culture · Music",
+      "headline": "Mariah does it again — 'All I Want for Christmas' is back at No. 1",
+      "body": "Right on schedule, Mariah Carey's 'All I Want for Christmas Is You' has climbed back to the top of the Billboard Hot 100 — becoming the first song ever to lead the chart across eight separate runs. It's her 19th career No. 1, the most of any solo artist, and holiday tunes now pack much of the top 10. Love it or not, the annual defrosting of Mariah is basically its own season now.",
+      "say": "Mariah's 'All I Want for Christmas' is back at No. 1 again — apparently the first song ever to top the chart in eight different runs. At this point her thawing out every December is a holiday tradition of its own. You a Christmas-music person, or sick of it by now?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Mariah Carey — All I Want For Christmas Is You (Official Video)", "url": "https://www.youtube.com/watch?v=yXQViqx6GMY" },
+        { "kind": "web", "text": "Mariah returns to Hot 100 No. 1 (In Music Blog)", "url": "https://inmusicblog.com/news/mariah-carey-all-i-want-for-christmas-is-you-hot-100-no-1/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎧",
+      "tag": "Culture · Talking Point",
+      "headline": "Spotify Wrapped is in — Bad Bunny runs it back for a record fifth time",
+      "body": "Everyone's sharing their Spotify Wrapped again, and at the very top it's a familiar face: Bad Bunny was the world's most-streamed artist for a record fifth time, racking up more than 19.5 billion streams. Drake landed second and Taylor Swift third globally — though here in the States, Drake edged out Swift for the top spot. A fun annual excuse to compare everyone's slightly embarrassing listening habits.",
+      "say": "Did you check your Spotify Wrapped? Bad Bunny was the most-streamed artist in the world again — his fifth time, which is a record. Always fun, and a little embarrassing, to see what you actually listened to all year. What topped yours?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Bad Bunny tops Spotify Wrapped a 5th time (Axios)", "url": "https://www.axios.com/2026/12/02/spotify-wrapped-2026-bad-bunny" }
+      ]
+    }
+  ]
+}
