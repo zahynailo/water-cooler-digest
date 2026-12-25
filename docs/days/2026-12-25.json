@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-25",
+  "label": "Friday, December 25, 2026",
+  "items": [
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Christmas Eve",
+      "headline": "A Christmas Eve nail-biter — Stroud and the Texans edge the Eagles 17-13",
+      "body": "Before today's big slate, Thursday night served up a nervy little cracker: C.J. Stroud capped a late drive with the go-ahead touchdown as the Houston Texans slipped past the Philadelphia Eagles 17-13 at a chilly Lincoln Financial Field. Neither team is playoff-bound, but it was a tight, back-and-forth one under the lights — exactly the kind of low-key game that's perfect to have on while you wrap the last of the presents.",
+      "say": "There was actually a game last night — Texans squeaked past the Eagles 17-13 on a late Stroud touchdown. Nice little appetizer before the whole Christmas Day lineup today. You catch any of it, or strictly family stuff last night?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Texans at Eagles — game page (NFL.com)", "url": "https://www.nfl.com/games/texans-at-eagles-2026-reg-16" },
+        { "kind": "web", "text": "Full box score (FOX Sports)", "url": "https://www.foxsports.com/nfl/week-16-houston-texans-vs-philadelphia-eagles-dec-24-2026-game-boxscore-11114" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🎄",
+      "tag": "NFL · Christmas Day",
+      "headline": "Football under the tree — a Christmas tripleheader, and it's all playoff rematches",
+      "body": "The main event is here: three NFL games today, and every one is a rematch of a game from last season's playoffs. Netflix has the daytime double — Packers at Bears (the league's oldest rivalry, and Chicago's first-ever home game on Christmas) at 10 a.m. Pacific, then Bills at Broncos — before Rams at Seahawks closes the night on FOX. It's the final year of Netflix's Christmas deal, so soak it up with a plate of leftovers.",
+      "say": "There's a full NFL slate today — three games, and they're all playoff rematches from last year. Perfect thing to throw on once the presents are unwrapped and everyone's in a food coma. You a football-on-Christmas person, or is today strictly family?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Christmas Day schedule & how to watch (CBS Sports)", "url": "https://www.cbssports.com/nfl/news/2026-nfl-christmas-games-schedule-matchups-tv-channels" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Christmas Day",
+      "headline": "Hoops on Christmas — and LeBron goes home to face the Lakers",
+      "body": "The NBA's Christmas showcase tips today with five games on ABC/ESPN. It opens with a Finals rematch — the Spurs at the Knicks at Madison Square Garden — but the one everyone's circled is LeBron James returning to Los Angeles, now in a 76ers jersey, to play his old Lakers in the afternoon. Heat-Celtics, Thunder-Timberwolves and a Nuggets-Warriors nightcap round out the marathon.",
+      "say": "NBA Christmas is loaded today — there's a Finals rematch, and LeBron goes back to L.A. to play the Lakers, except now he's on the Sixers. Hoops on Christmas is the perfect background noise. You do the NBA-on-Christmas thing, or is the day strictly family?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "NBA Christmas Day schedule (NBA.com)", "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27" }
+      ]
+    },
+    {
+      "cat": "cricket",
+      "emoji": "🏏",
+      "tag": "Cricket · Boxing Day Test",
+      "headline": "The tradition the rest of the world lives for — the Boxing Day Test starts tomorrow",
+      "body": "Ever wonder what Australians are glued to this time of year? It's this: the Boxing Day Test at the Melbourne Cricket Ground, where Australia host New Zealand starting tomorrow in front of a crowd that can top 90,000. It's five days of cricket at one of sport's great cathedrals — a genuinely fun, totally different thing to stumble onto in the background, and a great 'did you know' to drop on anyone who's traveled Down Under.",
+      "say": "Here's a fun one — in Australia the day after Christmas is all about the 'Boxing Day Test,' this giant cricket match at a 90,000-seat stadium in Melbourne. The whole country basically stops for it. You ever watched any cricket, or is it a total mystery like it is for most of us?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Australia v New Zealand — Boxing Day Test preview (cricket.com.au)", "url": "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026" }
+      ]
+    },
+    {
+      "cat": "tennis",
+      "emoji": "🎾",
+      "tag": "Tennis · United Cup",
+      "headline": "Tennis is almost back — the United Cup fires up the new season on New Year's Day",
+      "body": "The sport's offseason is nearly over: the United Cup — the mixed teams-of-nations event that opens the tennis year — starts New Year's Day in Perth and Sydney, with Coco Gauff leading Team USA and stars like Holger Rune and Emma Raducanu in the field. It's the fun, low-stakes warm-up before the Australian Open, and a nice sign that the long sports lull between the holidays is almost done.",
+      "say": "Tennis starts back up on New Year's Day — there's this team event, the United Cup, with Coco Gauff leading the US. Feels like the sports calendar's about to wake up again after the holiday lull. You follow tennis at all, or just tune in for the big Slams?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Gauff, Rune & Raducanu headline the 2027 field (Tennis Up To Date)", "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎶",
+      "tag": "Culture · Music",
+      "headline": "Wham! did it again — 'Last Christmas' is the UK's Christmas No. 1",
+      "body": "In a very British tradition decided today, Wham!'s 1984 classic 'Last Christmas' was crowned the UK's official Christmas No. 1 — becoming the first song ever to take the coveted holiday crown three times with the same recording. It held off a late charge from Elton John and CMAT's 'Step Into Christmas.' Forty-plus years on, George Michael's wintry heartbreak anthem still rules December.",
+      "say": "The Brits crown an official 'Christmas No. 1' song every year, and this year it's Wham!'s 'Last Christmas' — again, a song from 1984. Kind of love that it just refuses to die. You a Christmas-music person, or sick of it by now?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Wham! — Last Christmas (Official Video)", "url": "https://www.youtube.com/watch?v=E8gmARGvPlI" },
+        { "kind": "web", "text": "'Last Christmas' crowned Christmas No. 1 (Official Charts)", "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🍿",
+      "tag": "Culture · Box Office",
+      "headline": "Avengers hits $1 billion in six days — as Jumanji crashes into theaters today",
+      "body": "The movies are having a monster holiday. 'Avengers: Doomsday' — already the biggest opening weekend ever — blew past $1 billion worldwide in just six days, one of the fastest trips to the mark in history. And there's fresh competition today: 'Jumanji: Open World,' billed as the final chapter with Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan, opens Christmas Day as the family-friendly alternative. The theater is officially the place to be this week.",
+      "say": "The new Avengers already crossed a billion dollars in like six days — insane — and the new Jumanji opens today if you need something to drag the whole family to. Theaters are actually packed again. You getting out to the movies this break, or strictly a couch guy?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Jumanji: Open World — Official Trailer (Sony Pictures)", "url": "https://www.youtube.com/watch?v=zhApeaHMvfs" },
+        { "kind": "web", "text": "Avengers passes $1B; Jumanji opens Christmas (Box Office Pro)", "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🗼",
+      "tag": "Culture · TV",
+      "headline": "Au revoir, Emily — the final season landed just in time for the holidays",
+      "body": "A cozy binge for the slow days: 'Emily in Paris' dropped its sixth and final season on Netflix on Christmas Eve, all 10 episodes at once. Lily Collins' fashion-forward American abroad trades Paris for the sunshine of Greece and Monaco as the rom-com wraps up for good — all pretty outfits, dreamy scenery and will-they-won't-they drama. The ideal half-watch while you pick at leftovers on the couch.",
+      "say": "The last season of 'Emily in Paris' just dropped on Netflix — all ten episodes, and this time she's off to Greece and Monaco. Perfect easy binge for the lazy days this week. You ever get into that show, or is it more a 'my partner has it on' situation?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Emily in Paris: The Final Season — Official Teaser (Netflix)", "url": "https://www.youtube.com/watch?v=-t8LxYQrj70" },
+        { "kind": "web", "text": "Emily heads to Greece in the final season (Variety)", "url": "https://au.variety.com/2026/tv/news/emily-in-paris-season-6-trailer-emily-gabriel-reunite-finale-43154/" }
+      ]
+    }
+  ]
+}
