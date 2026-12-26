@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-26",
+  "label": "Saturday, December 26, 2026",
+  "items": [
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Christmas Day",
+      "headline": "LeBron goes home — and spoils it, as the Sixers roll past the Lakers",
+      "body": "The NBA's Christmas showcase delivered: LeBron James returned to L.A. in a 76ers jersey, got a chorus of boos, and then quietly went for 24 points, 12 rebounds and 6 assists as Philly beat his old Lakers 126-104 — and he set the all-time Christmas Day assists record along the way. The rest of the slate was loaded too: Victor Wembanyama dropped 41 to win 93-91 at Madison Square Garden, the red-hot Celtics ran their streak to 11, and Nikola Jokić stuffed the sheet with a triple-double in Denver's win over Golden State.",
+      "say": "LeBron went back to L.A. on Christmas to play the Lakers — except he's on the Sixers now, got booed, and then beat them anyway. Wild seeing him in another jersey. You catch any of the Christmas hoops, or was yesterday strictly family?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "76ers at Lakers — full game highlights (NBA)", "url": "https://www.youtube.com/watch?v=QKiTnGirLyQ" },
+        { "kind": "web", "text": "Christmas Day recaps, scores & highlights (NBA.com)", "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Christmas Day",
+      "headline": "A Christmas miracle in Denver — Allen to DJ Moore, and the Bears clinch",
+      "body": "Yesterday's NFL tripleheader had a little of everything. Josh Allen launched a 46-yard go-ahead touchdown to DJ Moore — who'd limped off earlier and come back — with just over a minute left, and the Bills held on 24-20 at Denver to grab control of the AFC's No. 1 seed. Earlier, Chicago edged the Packers 21-19 to clinch a playoff spot (D'Andre Swift tied the franchise's century-old single-season rushing-TD record), and the Seahawks closed the night with a 20-13 win over the Rams.",
+      "say": "Did you see the Bills' Christmas finish? Josh Allen threw a 46-yard bomb for the win with a minute left to beat Denver. And the Bears snuck in to clinch a playoff spot. Perfect football to doze through after the big meal. You get any games in yesterday?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "web", "text": "Allen's 46-yd TD to DJ Moore — Can't-Miss Play (NFL.com)", "url": "https://www.nfl.com/videos/can-t-miss-play-josh-allen-s-46-yard-td-launch-to-dj-moore-is-a-christmas-miracle-for-buffalo" },
+        { "kind": "web", "text": "Bills 24-20 Broncos — recap & scores (CBS Sports)", "url": "https://www.cbssports.com/nfl/news/broncos-vs-bills-live-updates-score-highlights-christmas/live/" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Boxing Day",
+      "headline": "Boxing Day football is here — a full Premier League slate today",
+      "body": "One of the sport's great traditions is live right now: a packed card of Premier League games the day after Christmas. Aston Villa got things rolling with a 2-0 win at Leeds (Nicolas Jackson opened the scoring), and the marquee games land later for a US viewer — runaway leaders Arsenal are in action, Liverpool visit promoted Hull, and Newcastle host Manchester City tonight. The ideal thing to have on while you work through the leftovers.",
+      "say": "The Brits play a full round of soccer the day after Christmas — it's on right now. Villa already won, and Liverpool and Man City play later today over here. Great leftovers-and-the-couch watch. You ever get into the Premier League?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Boxing Day fixtures & live scores (Premier League)", "url": "https://www.premierleague.com/results" },
+        { "kind": "web", "text": "Boxing Day games — talking points (Sky Sports)", "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points" }
+      ]
+    },
+    {
+      "cat": "cricket",
+      "emoji": "🏏",
+      "tag": "Cricket · Boxing Day Test",
+      "headline": "The MCG goes off — a record crowd for the Boxing Day Test",
+      "body": "Remember that giant cricket match Australia lives for? It's underway: a record Australia-New Zealand Test crowd of 83,620 packed the Melbourne Cricket Ground, which paused to honour late spin legend Shane Warne. Rain cut day one short with Australia 81 for 3 (Travis Head top-scored with a brisk 48), and Kiwi quick Kyle Jamieson grabbed his 100th Test wicket. The twist: New Zealand lead the series 1-0, so a win here hands them the whole thing.",
+      "say": "That huge Boxing Day cricket match in Melbourne is on — 83,000 people packed in, and they even did a tribute to Shane Warne. The whole country basically stops for it. You ever watched any cricket, or is it a total mystery like it is for most of us?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Rain, a record crowd & a Warne tribute at the MCG (IOL)", "url": "https://iol.co.za/sport/cricket/2026-12-26-rain-cuts-short-boxing-day-test-with-australia-813-as-mcg-honours-shane-warne/" },
+        { "kind": "web", "text": "Day one live blog (ABC News)", "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586" }
+      ]
+    },
+    {
+      "cat": "boxing",
+      "emoji": "🥊",
+      "tag": "Boxing · Upset",
+      "headline": "Lights out — Jake Paul knocked cold on Christmas Eve",
+      "body": "A genuine jaw-dropper out of Dubai: French kickboxing veteran Cedric Doumbe flattened Jake Paul with a clean left hook at 2:59 of the sixth round, dropping the YouTuber-turned-boxer for a brutal knockout on Christmas Eve. It's Paul's second straight KO loss — Anthony Joshua broke his jaw a year ago — and Paul had said beforehand he'd retire if he lost. Love him or hate him, everyone's got an opinion on this one.",
+      "say": "Did you see Jake Paul got knocked out cold on Christmas Eve? One left hook, lights out. He'd even said he'd retire if he lost. Whatever you think of the guy, it's a heck of a clip. You follow any of his circus, or tune it all out?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "web", "text": "Doumbe KOs Paul cold in Dubai (Sports Illustrated)", "url": "https://www.si.com/fannation/boxing/cedric-doumbe-knocks-jake-paul-out-cold-in-christmas-eve-showdown" },
+        { "kind": "web", "text": "Paul suffers second straight KO loss (ESPN)", "url": "https://www.espn.com/boxing/story/_/id/50875440/jake-paul-knocked-cedric-doumbe-second-straight-ko-loss" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Winter Classic",
+      "headline": "Outdoor hockey for New Year's Eve — the Avs visit the brand-new Mammoth",
+      "body": "A fun one to circle for the long weekend: the NHL Winter Classic hits a college football stadium on New Year's Eve, with the Colorado Avalanche facing the Utah Mammoth outdoors at Rice-Eccles Stadium in Salt Lake City. It's Utah's first-ever outdoor game — making the league's newest team the 32nd and final franchise to play one — and outdoor hockey under the lights is one of the prettiest things in sports. On TNT and HBO Max.",
+      "say": "There's outdoor hockey on New Year's Eve — the Winter Classic, in a football stadium in Salt Lake City. The games always look gorgeous, snow and all. You follow any hockey, or is it off your radar?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "2027 NHL Winter Classic — details & how to watch (NHL.com)", "url": "https://www.nhl.com/events/nhl-winter-classic/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🧙",
+      "tag": "Culture · TV",
+      "headline": "Back to Hogwarts — HBO's Harry Potter series lands on Christmas Day",
+      "body": "The big holiday TV event is here: HBO's lavish, book-by-book reboot of 'Harry Potter' premiered its first two episodes ('The Philosopher's Stone') on Christmas Day, kicking off a plan to adapt all seven novels across the next decade. Newcomer Dominic McLaughlin plays Harry and is getting the loudest praise in mostly positive early reviews, with a starry grown-up cast (John Lithgow's Dumbledore, Paapa Essiedu's Snape) around him. New episodes drop Sundays.",
+      "say": "HBO's new Harry Potter show just started on Christmas — they're doing the whole series, one book at a time, over like ten years. The kid playing Harry is getting great reviews. You a Potter household, or did that train leave the station for you?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Harry Potter — Official Final Trailer (HBO Max)", "url": "https://www.youtube.com/watch?v=5wUzpKCAD6k" },
+        { "kind": "web", "text": "First reactions praise the reboot (Variety)", "url": "https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎬",
+      "tag": "Culture · Film",
+      "headline": "Brad Pitt's back as Cliff Booth — and he's No. 1 on Netflix",
+      "body": "Perfect couch fare for the slow days: 'The Further Mis-Adventures of Cliff Booth' hit Netflix on Dec. 23 and rocketed to the top of the global charts. Brad Pitt reprises his Oscar-winning 'Once Upon a Time in Hollywood' stuntman — now, in 1977, a Hollywood fixer — in a slick film directed by David Fincher from a Quentin Tarantino script, with Elizabeth Debicki co-starring. Pitt, Fincher and Tarantino on one project is about as loaded as a movie gets.",
+      "say": "There's a new Brad Pitt movie that's No. 1 on Netflix — he plays that stuntman from 'Once Upon a Time in Hollywood' again, directed by David Fincher off a Tarantino script. Easy, stylish holiday watch. You getting any movies in over the break?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "The Further Mis-Adventures of Cliff Booth — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=RjEZaUBbUvU" },
+        { "kind": "web", "text": "Audience score tops critics as it hits Netflix (Forbes)", "url": "https://www.forbes.com/sites/timlammers/2026/12/23/brad-pitts-cliff-booth-rotten-tomatoes-audience-score-tops-critics-as-film-shifts-to-netflix/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎆",
+      "tag": "Culture · New Year's",
+      "headline": "Ringing in 2027 — Lainey Wilson headlines Times Square",
+      "body": "If you're staying in for New Year's Eve, the lineup's set: country superstar Lainey Wilson will close the night in Times Square on ABC's 'Dick Clark's New Year's Rockin' Eve,' hosted again by Ryan Seacrest (with Rita Ora). The stacked card mixes country (Luke Bryan, Shaboozey, Megan Moroney) with classics (Journey, Boyz II Men, Earth, Wind & Fire) and pop — something for whoever's on the couch at midnight.",
+      "say": "They announced the New Year's Rockin' Eve lineup — Lainey Wilson's headlining Times Square, and it's a grab-bag of country, Journey, Boyz II Men, the works. Good background for midnight. You do the ball-drop-on-TV thing, or are you asleep well before then?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Lainey Wilson to headline Times Square (95.5 QYK)", "url": "https://995qyk.com/2026/12/24/lainey-wilson-to-headline-times-square-on-new-years-rockin-eve/" }
+      ]
+    }
+  ]
+}
