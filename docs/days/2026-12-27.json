@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "label": "Sunday, December 27, 2026",
+  "items": [
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "Boxing Day delivered — and league-leaders Arsenal visit Palace today",
+      "body": "English football's festive rush rolled on. Manchester City won 2-1 at Newcastle (Erling Haaland opened it, Jérémy Doku bagged the winner) to climb to second, while Liverpool were held to a frustrating 1-1 draw at promoted Hull. Elsewhere Aston Villa beat Leeds 2-0, Brighton hammered Fulham 4-0, Tottenham edged Bournemouth 1-0 on a James Maddison strike, and Sunderland won 2-0 at Everton. The big one for a US viewer lands today: runaway leaders Arsenal travel to Crystal Palace (about 11 a.m. Pacific) looking to keep their cushion at the top.",
+      "say": "The Brits packed in a full round of soccer for Boxing Day — Man City won at Newcastle, Liverpool got held to a draw — and the leaders, Arsenal, play this morning over here. Perfect leftovers-and-the-couch watch. You ever get into the Premier League?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Boxing Day scores & the table (Premier League)", "url": "https://www.premierleague.com/results" },
+        { "kind": "web", "text": "Today's fixtures, incl. Palace v Arsenal (Premier League)", "url": "https://www.premierleague.com/fixtures" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · History",
+      "headline": "The Cooper Flagg show rolls on — back-to-back 15-assist nights, and a record",
+      "body": "The rookie everyone told you to watch has turned into a nightly event. Flagg went for 41 points, 7 rebounds and 15 assists as Dallas rallied past Phoenix 117-109 on Saturday — a night after a 39-point, 15-assist gem against Sacramento. That makes him the first player since 1972 to post back-to-back games of 35-plus points and 15-plus assists, and the youngest player in NBA history to go for 40 and 15. The Mavs have won four straight and suddenly look like appointment TV.",
+      "say": "Remember that rookie Cooper Flagg? He just went for 41 and 15 assists, the night after 39 and 15 — first guy to do that back-to-back since 1972, and the youngest ever to hit 40 and 15. The kid's unreal. You been keeping up with the NBA this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Flagg's historic night & Saturday's top performers (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-27-2026" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Week 16",
+      "headline": "Football fills the Sunday — a full Week 16 slate with the playoff race tightening",
+      "body": "After the Christmas tripleheader, there's a whole Sunday of NFL to work through the leftovers to: a nine-game Week 16 schedule with seeds and wild-card spots very much up for grabs on both sides of the bracket. The nightcap is the one to circle — the Jaguars visit the Cowboys on NBC's Sunday Night Football — with a stack of 1 p.m. and late-afternoon games (Chiefs-49ers among them) before it. Ideal to leave on all afternoon.",
+      "say": "There's a full Sunday of football today — nine games, and the playoff picture's really tightening up. Cowboys host the Jaguars on the Sunday nighter. Great thing to have on all afternoon. You watching any football down the stretch?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Week 16 Sunday schedule & how to watch (Yahoo Sports)", "url": "https://sports.yahoo.com/nfl/articles/channel-nfl-games-today-nfl-120718422.html" },
+        { "kind": "web", "text": "Updated playoff picture & bracket (FOX Sports)", "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16" }
+      ]
+    },
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Original Six",
+      "headline": "Overtime at the Bell Centre — the Canadiens stun the Leafs",
+      "body": "Hockey's oldest rivalry gave us a good one. Toronto looked set to escape Montreal when Auston Matthews forced overtime with a goal in the final two minutes of regulation — but Zachary Bolduc ended it 2:44 into OT to give the Canadiens a 3-2 win. Leafs-Habs with a frantic finish is as old-school as the sport gets, and a fun one to catch over the long weekend.",
+      "say": "Canadiens and Maple Leafs — the oldest rivalry in hockey — played a 3-2 overtime thriller last night, Montreal winning it in OT after Toronto tied it in the last two minutes. Those games always have an edge. You follow any hockey, or is it off your radar?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Maple Leafs vs. Canadiens — NHL highlights (NHL)", "url": "https://www.youtube.com/watch?v=-KSm0EOOybE" },
+        { "kind": "web", "text": "Canadiens 3-2 Maple Leafs (OT) — game center (NHL.com)", "url": "https://www.nhl.com/gamecenter/tor-vs-mtl/2026/12/26/2026020604" }
+      ]
+    },
+    {
+      "cat": "cricket",
+      "emoji": "🏏",
+      "tag": "Cricket · Boxing Day Test",
+      "headline": "Drama at the MCG — Australia collapse, and the Kiwis smell a series win",
+      "body": "That giant Boxing Day Test in Melbourne turned on its head. Australia were bowled out for just 228 — Travis Head's 48 the only real resistance — as New Zealand's Rachin Ravindra spun through them with a stunning 4 for 14. By stumps on day two the Black Caps had reached 109 for 3, trailing by 119 but firmly in control. Here's the kicker: New Zealand lead the three-match series 1-0, so winning here hands them the whole thing — a huge deal against their biggest rivals.",
+      "say": "That huge Boxing Day cricket match in Melbourne has gotten dramatic — Australia got bowled out cheaply and little New Zealand are in charge and could win the whole series. Even if the sport's a mystery, the stakes are fun. You ever watched any cricket?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "NZ reach 109-3, trail by 119 at stumps on day 2 (TBS News)", "url": "https://www.tbsnews.net/sports/australia-strike-late-new-zealand-reach-109-3-stumps-day-2-boxing-day-test-1644271" },
+        { "kind": "web", "text": "Day two live blog (Stuff NZ)", "url": "https://www.stuff.co.nz/sport/361064951/black-caps-v-australia-all-you-need-know-about-boxing-day-test-mcg" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🍿",
+      "tag": "Culture · Box Office",
+      "headline": "A blockbuster Christmas — 'Jumanji' opens big as 'Avengers' nears a holiday record",
+      "body": "The movies owned the holiday. 'Avengers: Doomsday' pulled a monster second weekend of around $122 million, pushing it past $1.2 billion worldwide (and roughly $519M at home) in just over a week. 'Jumanji: Open World' opened to a hefty ~$26M on Christmas Day (about $50M for the frame), and 'Dune: Part Three' is still rolling — adding up to one of the biggest Christmas box-office weekends on record, near $280M across all films. Theaters are packed again.",
+      "say": "The movies are having a monster holiday — the new Avengers already blew past $1.2 billion, and the new Jumanji opened big on Christmas Day. Theaters are actually packed this week. You getting out to a movie over the break, or strictly a couch guy?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Jumanji: Open World — Official Trailer (Sony Pictures)", "url": "https://www.youtube.com/watch?v=zhApeaHMvfs" },
+        { "kind": "web", "text": "'Doomsday' leads a near-record Christmas frame (Deadline)", "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎖️",
+      "tag": "Culture · TV",
+      "headline": "A night for the legends — the Kennedy Center Honors air tonight",
+      "body": "A classy one for the couch: the 49th Kennedy Center Honors air tonight on CBS (and stream on Paramount+), saluting a star class of Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell. Expect the usual all-star tributes — Garth Brooks and Trisha Yearwood among those saluting country great Mandrell — and, to close the night, Anka himself performing 'My Way,' the song he wrote. Taped earlier this month, it's all nostalgia and showstoppers.",
+      "say": "The Kennedy Center Honors are on tonight — they're saluting Paul Anka, Barbara Mandrell, Andy Garcia and more, and apparently Anka closes it singing 'My Way,' which he actually wrote. Nice, classy watch. You ever catch that show, or more of a game-on-the-other-channel household?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "How to watch the 49th Kennedy Center Honors (CBS8)", "url": "https://www.cbs8.com/article/news/nation-world/kennedy-center-honors-2026-how-to-watch-december-27/507-01fe0e81-9ca3-452a-8932-d540e7a27e1e" },
+        { "kind": "web", "text": "The 49th class of honorees (Kennedy Center)", "url": "https://www.kennedy-center.org/news-room/press-release-landing-page/49th-kc-honorees/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🏆",
+      "tag": "Culture · Awards",
+      "headline": "Awards season is here — the Golden Globes land January 10",
+      "body": "Hollywood's long awards march is officially underway. The 84th Golden Globes air Jan. 10 with Nikki Glaser back as host, and the nominations are loaded: Christopher Nolan's sweeping epic 'The Odyssey' leads the film field with nine nods, while 'Beef' tops TV with five. It's the fun, boozy kickoff to the season — and a handy excuse to start filling out your watch list before the Oscars race really heats up.",
+      "say": "Awards season's starting up — the Golden Globes are January 10, and Christopher Nolan's 'The Odyssey' is leading with nine nominations. Always a good excuse to pad out the watch list. You keep up with the awards shows, or tune them out?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "84th Golden Globe nominations announced (AP via Boston 25)", "url": "https://www.boston25news.com/news/trending/golden-globes-nominations-announced/KOBP7E3QXBGEZHHNZJKV45SPXA/" },
+        { "kind": "web", "text": "Full 2027 Golden Globe nominations list (Billboard)", "url": "https://www.billboard.com/lists/2026-golden-globe-award-nominations-list/" }
+      ]
+    }
+  ]
+}
