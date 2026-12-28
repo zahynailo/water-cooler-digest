@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-28",
+  "label": "Monday, December 28, 2026",
+  "items": [
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Week 16",
+      "headline": "Jaguars spoil the Cowboys' night — and the Chiefs find new life",
+      "body": "A full Sunday of leftover-couch football delivered some shakeups. On Sunday Night Football the Jaguars jumped out 14-0 and then had to win it all over again, holding on to beat the Cowboys 30-24. Earlier, Kansas City breathed fresh air into its season with a gritty 20-9 win over the 49ers after a 6-6 halftime slog, the Panthers clinched the NFC South with a 16-6 defensive grind at Pittsburgh, and the Jets flattened the Patriots 34-0. There's still a Monday nighter tonight to close out Week 16, with the playoff bracket tightening by the hour.",
+      "say": "Did you catch the Jaguars knocking off the Cowboys on Sunday night? And the Chiefs are suddenly alive again. There's one more game tonight to wrap the weekend. The playoff picture's getting fun — you following any of it down the stretch?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Winners & losers from Week 16 (Yahoo Sports)", "url": "https://sports.yahoo.com/nfl/articles/nfl-winners-losers-week-16-005408456.html" },
+        { "kind": "web", "text": "Updated playoff picture post-Week 16 (Bleacher Report)", "url": "https://bleacherreport.com/articles/25549649-nfl-playoff-scenarios-2026-27-wild-card-picture-postseason-bracket-post-week-16" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "Arsenal held at Palace — but still sitting pretty on top",
+      "body": "The runaway leaders dropped a couple of points in a frustrating one at Selhurst Park. Kai Havertz nudged Arsenal ahead off a Martin Ødegaard assist, but Axel Disasi rose to head in an equalizer and the game finished 1-1. It's a small dent rather than a disaster — Arsenal head into the new year still four points clear of second-place Manchester City, while Crystal Palace nudge off the bottom of the table. The title race keeps simmering.",
+      "say": "Arsenal got held to a draw at Crystal Palace, but they're still four points clear at the top heading into the new year. They've been so far ahead it barely dented them. You ever get into the Premier League, or more of a once-in-a-while thing?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Crystal Palace 1-1 Arsenal — score, goals, reaction (NBC Sports)", "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27" },
+        { "kind": "web", "text": "Report: Palace 1-1 Arsenal (inc. goals) (Arseblog)", "url": "https://arseblog.news/2026/12/report-crystal-palace-1-1-arsenal-inc-goals-2/" }
+      ]
+    },
+    {
+      "cat": "cricket",
+      "emoji": "🏏",
+      "tag": "Cricket · Boxing Day Test",
+      "headline": "History in the air at the MCG — Blundell's century has New Zealand on the brink",
+      "body": "That giant Melbourne Test has swung firmly New Zealand's way. Tom Blundell dug in for an unbeaten hundred on day three — becoming the first Kiwi ever to score three Test centuries on Australian soil — to push the Black Caps to 346 for 7 and a commanding lead of 118. Here's the enormous part: New Zealand already lead the series, so closing this out would hand them the Trans-Tasman Trophy in Australia for the first time in 41 years. Day four could be a historic one.",
+      "say": "That huge cricket match in Melbourne has gotten dramatic — little New Zealand are now in charge and on the verge of beating Australia on their own turf for the first time in 41 years. Even if the sport's a total mystery, the stakes are wild. You ever watched any cricket?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Blundell sets NZ record with century on day three (ABC News)", "url": "https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726" },
+        { "kind": "web", "text": "Blundell's hundred puts NZ in charge (The Brief)", "url": "https://www.thebrief.news/en/standard/article/53195/blundells-unbeaten-hundred-puts-new-zealand-in-charge-at-the-mcg" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🏆",
+      "tag": "College Football · Playoff",
+      "headline": "The real stuff starts now — College Football Playoff quarterfinals this week",
+      "body": "Bowl season graduates to the big leagues: the CFP quarterfinals kick off Wednesday, Dec. 30 with the Fiesta Bowl, where Utah — the nation's last remaining unbeaten team — makes its playoff debut against Miami. Then New Year's Day is a three-course feast: the Cotton Bowl (Notre Dame vs. Iowa) at noon ET, the Peach Bowl (No. 1 Georgia vs. BYU), and the Rose Bowl (Texas vs. Wake Forest) under the lights. Win and you're on to the semifinals in mid-January.",
+      "say": "The College Football Playoff heats up this week — Utah, the only unbeaten team left, plays Wednesday, then there are three more quarterfinals on New Year's Day, including a Rose Bowl. Perfect holiday-week background football. You got a team, or just tune in for the big ones?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Previewing every quarterfinal matchup (ESPN)", "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview" },
+        { "kind": "web", "text": "Full 12-team bracket, dates & times (CBS Sports)", "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · MVP Race",
+      "headline": "Stat-sheet stuffers — Giannis and Jokić both go off on the same night",
+      "body": "The MVP conversation got louder on a busy Sunday. Giannis Antetokounmpo put up a tidy 28-point, 10-rebound, 10-assist triple-double for Milwaukee, while Nikola Jokić — never one to be outdone — just missed one of his own with 27 points, 13 boards and 9 dimes as Denver rolled past Utah 128-112. Two of the best big men the league has ever seen, trading all-around masterpieces on the same night. The race for the award is wide open and genuinely fun.",
+      "say": "The NBA MVP race is a blast this year — Giannis had a triple-double and Jokić nearly had one too, both on the same night. Those two are just absurd. Who's your pick for best in the league right now?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Sunday's scores & stat leaders (Land of Basketball)", "url": "https://www.landofbasketball.com/nba_daily_summary/20261227.htm" },
+        { "kind": "web", "text": "Dec. 27 top performances (NBA.com)", "url": "https://www.nba.com/news/starting-5-december-27-2026" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎲",
+      "tag": "Culture · Box Office",
+      "headline": "The numbers are in — 'Jumanji' opens to $56M as 'Avengers' sails past $1.5 billion",
+      "body": "The holiday box-office tallies landed, and the theaters really are packed. 'Jumanji: Open World' opened to about $56 million — the second-biggest debut in the franchise's history, trailing only 2019's 'The Next Level' — while 'Avengers: Doomsday' ruled a second straight weekend with roughly $118 million and blew past $1.5 billion worldwide. Add 'Dune: Part Three' still chugging along and it's one of the healthiest holiday movie stretches in ages.",
+      "say": "Those holiday movie numbers are nuts — the new Jumanji opened to $56 million and Avengers already crossed $1.5 billion worldwide. Theaters are actually packed again. You get out to anything over the break, or strictly a couch guy?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Jumanji: Open World — Official Trailer (Sony Pictures)", "url": "https://www.youtube.com/watch?v=zhApeaHMvfs" },
+        { "kind": "web", "text": "'Doomsday' dominates, 'Jumanji' starts strong (Variety)", "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎸",
+      "tag": "Culture · Music",
+      "headline": "The album that owned the year — Morgan Wallen tops Billboard's 2026 list",
+      "body": "As everyone trades their 'best of 2026' takes, here's the headline from the album side: Morgan Wallen's 'I'm the Problem' was named Billboard's No. 1 album of the whole year — and the kicker is it came out back in May 2025 and simply never left the top 10. With that, Wallen becomes the first male artist in history to land three different year-end No. 1 albums. Love country or not, the guy's run has been ridiculous.",
+      "say": "Morgan Wallen had the biggest album of 2026 — and it actually came out in 2025 and just never went away. He's now the first guy ever with three different year-end No. 1 albums. Wild staying power. What topped your listening this year?",
+      "watch": "▶ Worth a listen",
+      "links": [
+        { "kind": "web", "text": "'I'm the Problem' named Billboard's top album of 2026 (Whiskey Riff)", "url": "https://www.whiskeyriff.com/2026/11/30/morgan-wallens-im-the-problem-named-billboards-top-album-of-2026/" },
+        { "kind": "web", "text": "Wallen claims the biggest album of 2026 (American Songwriter)", "url": "https://americansongwriter.com/ella-langley-makes-billboard-history-but-its-a-fellow-country-superstar-who-claims-the-biggest-album-of-2026/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎭",
+      "tag": "Culture · TV",
+      "headline": "Double trouble — Jamie Dornan plays twins in Netflix's 'The Twin'",
+      "body": "A meaty one to circle for the long weekend: 'The Twin' drops all six episodes on Netflix on New Year's Day, with Jamie Dornan pulling double duty as identical twin brothers in a twisty thriller opposite Mackenzie Davis. It's the centerpiece of a stacked holiday-week watch list that also serves up the Season 2 finale of 'Dexter: Resurrection' — plenty to get lost in while the sports calendar catches its breath.",
+      "say": "There's a new Netflix thriller coming New Year's Day where Jamie Dornan plays his own twin — looks properly creepy. Feels like the perfect dark-and-stormy binge for the lazy days this week. You into that kind of thing, or more a comfort-rewatch person over the holidays?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "'The Twin' — release date, cast & first look (Netflix Tudum)", "url": "https://www.netflix.com/tudum/articles/the-twin-release-date-cast-news" },
+        { "kind": "web", "text": "40+ premieres & finales this week (TVLine via Yahoo)", "url": "https://www.yahoo.com/entertainment/tv/articles/watch-week-40-premieres-finales-210000447.html" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🧪",
+      "tag": "Culture · Streaming",
+      "headline": "Class is in session — Mark Rober's 'Schooled!' hits Netflix New Year's Day",
+      "body": "If you've got kids (or just like watching stuff explode), this one's for you: beloved science YouTuber Mark Rober brings 'Schooled!' to Netflix on Jan. 1, playing the principal of 'CrunchLabs Academy,' where young inventors take on wild challenges — pranks encouraged, messes mandatory — for a prize that includes a college education. It's bright, brainy, family-friendly chaos of exactly the kind that buys parents a couple hours of peace.",
+      "say": "That science guy Mark Rober from YouTube has a new Netflix show dropping New Year's Day where kids basically compete by blowing things up. Great one if you've got little ones at home over the break. Your crew watch any of his stuff?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Mark Rober's Schooled! — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=pJ6gLdpL8lM" },
+        { "kind": "web", "text": "'Schooled!' cast, premiere date & details (Netflix Tudum)", "url": "https://www.netflix.com/tudum/articles/schooled-mark-rober-series-casting" }
+      ]
+    }
+  ]
+}
