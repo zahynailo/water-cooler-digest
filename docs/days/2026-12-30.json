@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-30",
+  "label": "Wednesday, December 30, 2026",
+  "items": [
+    {
+      "cat": "ncaaf",
+      "emoji": "🏆",
+      "tag": "College Football · Playoff",
+      "headline": "The real playoff starts tonight — unbeaten Utah meets Miami in the Fiesta Bowl",
+      "body": "Bowl season graduates to the big time: the College Football Playoff quarterfinals kick off tonight with the Fiesta Bowl, and it's a cracker. No. 2 Utah — the only unbeaten team left in the country at 13-0 — makes its playoff debut against a dangerous Miami (12-2) at State Farm Stadium in Glendale (around 4:30 p.m. Pacific, on TNT and HBO Max). Win and it's on to the Sugar Bowl semifinal on Jan. 15. Three more quarterfinals follow on New Year's Day.",
+      "say": "The college football playoff actually kicks off tonight — unbeaten Utah against Miami in the Fiesta Bowl. Perfect thing to throw on this afternoon. You got a team you're pulling for, or just here for the chaos?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Fiesta Bowl preview: Utah vs. Miami (AZ Family)", "url": "https://www.azfamily.com/2026/12/24/fiesta-bowl-will-likely-come-down-which-team-can-slow-other-teams-stars/" },
+        { "kind": "web", "text": "Full CFP bracket, dates & times (CBS Sports)", "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Premier League",
+      "headline": "City hit a wall at Everton — a 0-0 draw, and Arsenal stay clear at the top",
+      "body": "Manchester City couldn't break through at Everton on Tuesday night, held to a 0-0 draw as debutant goalkeeper Gerónimo Rulli kept a clean sheet and defender James Tarkowski headed an Erling Haaland effort off his own goal line. The dropped points leave City a few back of runaway leaders Arsenal heading into the new year. The festive pile-up rolls on tonight, too: Aston Villa host Liverpool (about 12:15 p.m. Pacific), ideal couch viewing while the US calendar catches its breath.",
+      "say": "Man City got held to a nil-nil at Everton, so Arsenal are still sitting pretty at the top. There's more on tonight — Villa and Liverpool. Good thing to have on. You ever get into the Premier League, or just tune in for the big ones?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Everton 0-0 Man City — match report (Man City)", "url": "https://www.mancity.com/news/mens/everton-v-city-29-december-2026-63934169" },
+        { "kind": "web", "text": "Today's fixtures & the table (Premier League)", "url": "https://www.premierleague.com/fixtures" }
+      ]
+    },
+    {
+      "cat": "nba",
+      "emoji": "🏀",
+      "tag": "NBA · Wonder Kid",
+      "headline": "Cooper Flagg caps a month for the ages — another triple-double, then an injury scare",
+      "body": "The rookie everyone's talking about just keeps rewriting the record book. Flagg stuffed the stat sheet with 39 points, 11 rebounds and 10 assists as Dallas beat the Heat for its fifth straight win — becoming the youngest player in NBA history to average 30-plus points and 10-plus assists across a full calendar month. The lone worry: he left late grabbing at his right arm, though the Mavs said there were no broken bones. Dallas has quietly turned into must-watch TV.",
+      "say": "That rookie Cooper Flagg had another monster night — 39 points and a triple-double — and he's putting up numbers nobody his age ever has. He tweaked his arm late, which is the only scary part. You been keeping up with the NBA this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Flagg hurts arm, caps 39-point triple-double in Mavs' win (ESPN)", "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win" },
+        { "kind": "web", "text": "Flagg completes a historic month (953 The Score)", "url": "https://www.953thescore.com/2026/12/29/nba-roundup-cooper-flagg-completes-historic-month-with-triple-double/" }
+      ]
+    },
+    {
+      "cat": "cricket",
+      "emoji": "🏏",
+      "tag": "Cricket · Boxing Day Test",
+      "headline": "So close — rain robs New Zealand of a historic win at the MCG",
+      "body": "A cruel, soggy ending to that giant Boxing Day Test in Melbourne: chasing a modest target on the final day, New Zealand were well on their way to a famous upset when persistent rain washed out the last session and forced a draw. Kiwi quick Nathan Smith had bowled his heart out (6 for 77), but the weather had the final word. The silver lining for New Zealand — they still lead the three-match series 1-0, so a win in the final Test in Sydney next week would hand them their first series triumph in Australia in roughly 40 years.",
+      "say": "That huge cricket match in Australia ended in the cruelest way — New Zealand were about to pull off a historic upset and the rain washed it out. But they can still make history in the final match next week. Even if the sport's a mystery, the drama's fun. You ever watched any cricket?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Boxing Day Test ends in a rain-hit draw (ABC News)", "url": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468" },
+        { "kind": "web", "text": "Rain robs NZ of a historic MCG triumph (NationPress)", "url": "https://www.nationpress.com/all/rain-robs-nz-of-historic-mcg-triumph" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🕷️",
+      "tag": "Culture · Film",
+      "headline": "A sneak peek at 2027 — the 'Spider-Verse' finale trailer has fans buzzing",
+      "body": "With the year winding down, Hollywood's 2027 slate is coming into view — and the one lighting up the internet is 'Spider-Man: Beyond the Spider-Verse.' The first full trailer for the long-delayed finale of the Miles Morales animated trilogy is out, promising a wild, emotional, multiverse-shattering send-off when it hits theaters (and IMAX) on June 18. It headlines a stacked year to come that also teases new 'Dune,' 'Frozen,' 'Gremlins' and 'Mummy' chapters.",
+      "say": "The trailer for the final 'Spider-Verse' movie just dropped and it looks incredible — those films are gorgeous. Got me looking at everything coming to theaters in 2027. You get out to the movies much, or wait for streaming?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Spider-Man: Beyond the Spider-Verse — Official Trailer (Sony Pictures)", "url": "https://www.youtube.com/watch?v=pDFKv81BxFU" },
+        { "kind": "web", "text": "The most anticipated movies of 2027 (Looper)", "url": "https://www.looper.com/2295476/most-anticipated-movies-2027/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🍿",
+      "tag": "Culture · Streaming",
+      "headline": "Your January queue is stacked — Denzel and Pattinson pull a heist on Netflix",
+      "body": "If you burned through everything over the break, reinforcements are coming. Netflix's January lineup is loaded: 'The Take' (Jan. 15) pairs Denzel Washington and Robert Pattinson for a slick Manhattan bank-heist thriller, the reality juggernaut returns with 'Squid Game: The VIP Challenge' (Jan. 27), and sci-fi favorite '3 Body Problem' drops a new season. Plenty to line up before the sports calendar fully wakes back up.",
+      "say": "Netflix has a loaded January coming — there's a heist movie with Denzel Washington and Robert Pattinson, of all pairings, plus a new 'Squid Game' spinoff. Already building my list. You got anything you're waiting to watch?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Everything coming to Netflix in January 2027 (TVLine)", "url": "https://tvline.com/2342099/netflix-january-2027-movies-tv-shows-list" },
+        { "kind": "web", "text": "'The Take' first trailer: Denzel & Pattinson (TheWrap)", "url": "https://www.thewrap.com/creative-content/movies/the-take-trailer-robert-pattinson-denzel-washington-netflix/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎵",
+      "tag": "Culture · Music",
+      "headline": "The 2027 music calendar is already filling up fast",
+      "body": "It's not just the movies — the new year's record racks are shaping up nicely too. Lana Del Rey has teased that she's got multiple finished albums ready to go, Motown legend Stevie Wonder has a new one ('Through the Eyes of Wonder') on the way, and rising favorite Lizzy McAlpine is lining up her next LP ('Angel'). A fun excuse to think about which artist you're most hoping delivers in the year ahead.",
+      "say": "Looks like 2027's going to be a big year for new music — Lana Del Rey apparently has a couple albums finished, and even Stevie Wonder has a new one coming. Who are you hoping drops something good this year?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "New album releases coming in 2027 (Official Charts)", "url": "https://www.officialcharts.com/chart-news/new-album-releases-2027/" },
+        { "kind": "web", "text": "The 15 most anticipated albums of 2027 (Sortir à Paris)", "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/362470-music-blondie-charlotte-cardin-and-the-15-most-anticipated-albums-of-2027" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🔤",
+      "tag": "Culture · Talking Point",
+      "headline": "'Agency,' 'slopaganda,' 'maxxing' — the dictionaries have spoken on 2026",
+      "body": "A fun, very-2026 time capsule to argue about: the big dictionaries have crowned their Words of the Year, and AI anxiety is all over the list. Merriam-Webster went with 'agency' (that creeping worry about handing control to the machines), Oxford picked 'slopaganda,' Dictionary.com chose 'maxxing,' and Cambridge went deep with 'human.' Half of them you've probably said out loud; the other half you'll nod along to while quietly Googling.",
+      "say": "The dictionaries picked their words of the year — Merriam-Webster went with 'agency,' and Oxford's was 'slopaganda,' which I had to look up. Funny little snapshot of the year. You pick up any new slang in 2026, or is that a losing battle?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "'Agency' is Merriam-Webster's 2026 word of the year (AP)", "url": "https://www.wfsb.com/2026/12/14/agency-is-merriam-websters-2026-word-year-ai-played-role/" },
+        { "kind": "web", "text": "The 2026 Words of the Year, explained (Smithsonian)", "url": "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/" }
+      ]
+    }
+  ]
+}
