@@ -1,0 +1,123 @@
+{
+  "date": "2027-01-01",
+  "label": "Friday, January 1, 2027",
+  "items": [
+    {
+      "cat": "nhl",
+      "emoji": "🏒",
+      "tag": "NHL · Winter Classic",
+      "headline": "A fairy-tale finish in the snow — the baby Mammoth win their first Winter Classic",
+      "body": "The perfect New Year's Eve nightcap: in front of a packed football stadium in Salt Lake City, the Utah Mammoth — the NHL's newest team, playing its first-ever outdoor game — scored twice in the final five minutes to stun the Colorado Avalanche 2-1. MacKenzie Weegar tied it with about five minutes left, then Vincent Trocheck buried the winner with 44 seconds on the clock, breaking Avs hearts after Gabriel Landeskog's second-period goal had them ahead all night.",
+      "say": "Did you catch the outdoor hockey last night? That brand-new Utah team scored twice in the last five minutes to win the Winter Classic in their first try — winner with 44 seconds left. Those snowy stadium games look unreal. You follow any hockey, or is it off your radar?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "Mammoth 2-1 Avalanche — Winter Classic recap (ESPN)", "url": "https://www.espn.com/nhl/recap/_/gameId/401891812" },
+        { "kind": "web", "text": "Avs blow a late lead in heartbreaking outdoor loss (Sports Illustrated)", "url": "https://www.si.com/nhl/avalanche/onsi/news/avalanche-collapse-late-heartbreaking-winter-classic-loss-mammoth" }
+      ]
+    },
+    {
+      "cat": "ncaaf",
+      "emoji": "🏈",
+      "tag": "College Football · Playoff",
+      "headline": "The couch is booked — playoff quarterfinals all day today, after a wild bowl Thursday",
+      "body": "New Year's Day is a college-football feast. Three Playoff quarterfinals run back-to-back-to-back: the Cotton Bowl (Notre Dame vs. Iowa) at noon ET, the Peach Bowl (No. 1 Georgia vs. BYU), and a nightcap Rose Bowl (Texas vs. Wake Forest), with a spot in the semifinals on the line in each. It caps a busy Thursday of bowls, where Ole Miss rolled USC 35-24 in Las Vegas, UCLA shut out SMU 30-0 in the Sun Bowl, and Nebraska edged Florida 22-18 in Tampa.",
+      "say": "Today's basically a holiday for college football — three playoff quarterfinals, including a Rose Bowl, all afternoon and night. Perfect day to not move off the couch. You got a team you're pulling for, or just here for the games?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Bowl & Playoff schedule, scores & TV times (NCAA.com)", "url": "https://www.ncaa.com/news/football/article/2026-12-30/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times" },
+        { "kind": "web", "text": "Full Playoff bracket & quarterfinal times (CBS Sports)", "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/" }
+      ]
+    },
+    {
+      "cat": "soccer",
+      "emoji": "⚽",
+      "tag": "Soccer · Transfers",
+      "headline": "Let the madness begin — the January transfer window opens today",
+      "body": "Soccer's wildest month of rumor and chaos is officially open: the January window runs from today through the evening of February 1, and every club has a wish list. Runaway Premier League leaders Arsenal are pushing to land RB Leipzig winger Antonio Nusa, Manchester United are expected to be busy fixing several holes, while Chelsea and Manchester City plan to stay cautious and save their money for the summer. Expect a month of 'here we go' headlines and deadline-day drama.",
+      "say": "The January transfer window just opened, which is basically soap-opera season for soccer fans — every club chasing somebody, wild rumors all month. Arsenal are supposedly going big. You follow any of the transfer circus, or just wait to see who shows up?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "What every Premier League club plans in the January window (Sky Sports)", "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window" },
+        { "kind": "web", "text": "When does the 2027 January window open and close? (inkl)", "url": "https://www.inkl.com/news/when-does-the-2027-january-transfer-window-open" }
+      ]
+    },
+    {
+      "cat": "darts",
+      "emoji": "🎯",
+      "tag": "Darts · World Championship",
+      "headline": "The darts hits its big day — Littler vs. Rob Cross in a New Year's quarterfinal",
+      "body": "The gloriously rowdy World Darts Championship reaches its business end at London's Ally Pally, and today's quarterfinal is a cracker: two-time defending champ Luke Littler (who breezed past Cor Dekker 4-1) takes on 2018 winner Rob Cross. Cross earned the date by ending the tournament's feel-good story — 22-year-old Beau Greaves, the first woman ever to reach the last 16, who went down 4-2 after a blistering Cross start. Winners here are two wins from Saturday's final.",
+      "say": "The big London darts is down to the quarterfinals today, and the kid, Luke Littler, is going for a third title in a row. The whole thing is beer-soaked, costume-wearing chaos and weirdly addictive TV. You ever stumbled onto the darts over the holidays?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Cross ends Greaves' historic run, sets up Littler quarterfinal (Sky Sports)", "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace" },
+        { "kind": "web", "text": "Greaves on her history-making run: 'It was massive for me' (Sporting Life)", "url": "https://sportinglife.com/darts/news/it-wasnt-to-be-but-a-last-16-at-the-world-championship-was-massive-for-me-beau-greaves-takes-positive-after-history-making-run-ends/236322" }
+      ]
+    },
+    {
+      "cat": "nfl",
+      "emoji": "🏈",
+      "tag": "NFL · Week 17",
+      "headline": "Win-and-in season — Week 17 this weekend, and the seeding scramble is on",
+      "body": "The NFL's playoff math gets real this weekend. Saturday serves a doubleheader — Commanders at Jaguars, then Chiefs at Chargers in a juicy AFC West night game — before Sunday's full slate, capped by Broncos at Patriots on Sunday Night Football (and Eagles-49ers moved to the late-afternoon window). With one week left after this, byes, division titles and wild-card spots are all still up for grabs. Ideal leave-it-on-all-weekend football.",
+      "say": "The NFL playoff picture really tightens up this weekend — Chiefs and Chargers on Saturday night is the fun one, and a bunch of teams are fighting for seeding. Great weekend to park on the couch. You following the playoff race down the stretch?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "Week 17 schedule, matchups & TV (NBC Sports)", "url": "https://www.nbcchicago.com/news/sports/nfl/nfl-week-17-schedule-games-matchups-times-tv-2026/4033552/" },
+        { "kind": "web", "text": "Full Week 17 slate & kickoff times (ESPN)", "url": "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎖️",
+      "tag": "Culture · Honours",
+      "headline": "Arise, Sir Wallace's dad — Nick Park knighted in the New Year Honours",
+      "body": "The UK's New Year Honours list landed, and it's got a lovely one for animation fans: Nick Park, the clay-wizard behind Wallace & Gromit, is now Sir Nick Park. Paralympic legend Sarah Storey was made a Dame Grand Cross, and over in New Zealand, cricket great Kane Williamson was knighted. (Still no gong for England captain Harry Kane — the internet had thoughts.) A nice, feel-good way to kick off the year.",
+      "say": "The Brits handed out their New Year honours and they knighted the Wallace & Gromit guy — it's Sir Nick Park now. Kind of perfect. If they gave you an honorary knighthood for one thing you're great at, what would it be for?",
+      "watch": "▶ The clip everyone saw",
+      "links": [
+        { "kind": "yt", "text": "Wallace & Gromit: Vengeance Most Fowl — Official Trailer (Netflix)", "url": "https://www.youtube.com/watch?v=X0ZGf2B01uU" },
+        { "kind": "web", "text": "Every celebrity on the 2027 New Year Honours list (PinkNews)", "url": "https://www.thepinknews.com/2026/12/30/new-year-honours-2027-celebrities/" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎺",
+      "tag": "Culture · New Year's",
+      "headline": "Feathers, sequins and banjos — Philly's Mummers strut this morning",
+      "body": "One of America's strangest, most wonderful New Year's traditions is happening right now: Philadelphia's Mummers Parade, where nearly 10,000 costumed performers in wild feathered getups strut up Broad Street from City Hall. Comics, Wench Brigades, ornate Fancies and the famous string bands (think banjos, saxophones and glockenspiels in head-to-toe glitter) compete all day. It's 125-plus years old, gloriously over-the-top, and completely unlike anything else.",
+      "say": "Ever heard of the Mummers Parade in Philly? Thousands of people in insane feathered costumes strut up the street playing banjos on New Year's morning — it's a century-old tradition and totally bananas. You have any weird hometown traditions like that?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "yt", "text": "Ferko String Band — a classic Mummers routine", "url": "https://www.youtube.com/watch?v=ZObfyL5G8L0" },
+        { "kind": "web", "text": "2027 Mummers Parade: route, time & how to watch (Philadelphia Inquirer)", "url": "https://www.inquirer.com/news/philadelphia/mummers-parade-philadelphia-2027-route-time-how-to-watch-20261228.html" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🎻",
+      "tag": "Culture · Music",
+      "headline": "The classiest thing on TV today — Vienna's New Year's Concert",
+      "body": "If you want something beautiful in the background this morning, the Vienna Philharmonic's New Year's Concert streams from the golden Musikverein hall around 11:15 a.m. Vienna time (it airs in the US on PBS's Great Performances). This year the baton goes to Tugan Sokhiev for the first time, the program leans into the 200th birthday of waltz king Josef Strauss, and — as always — it closes with 'The Blue Danube' and a clap-along 'Radetzky March.' Pure, gilded New Year's coziness.",
+      "say": "There's this gorgeous Vienna orchestra concert that plays every New Year's morning — waltzes in a golden hall, the whole world watches it. Makes for the fanciest possible background music while you make coffee. You a classical-music person at all, or is that not your thing?",
+      "watch": "▶ Watch it live",
+      "links": [
+        { "kind": "web", "text": "The 2027 New Year's Concert program, explained (Vienna.at)", "url": "https://www.vienna.at/the-programme-for-the-2027-new-years-concert-in-vienna/11708699" },
+        { "kind": "web", "text": "New Year's Concert — about the tradition (Vienna tourism)", "url": "https://www.wien.info/en/music-stage-shows/classic/new-years-concert-354184" }
+      ]
+    },
+    {
+      "cat": "culture",
+      "emoji": "🥂",
+      "tag": "Culture · Talking Point",
+      "headline": "Cheers to… not? It's Dry January again",
+      "body": "The year's most popular group resolution is back: Dry January, the month-long booze break that started as a small UK charity campaign and is now everywhere. Surveys say roughly 18% of UK drinkers and close to a fifth of Americans plan to give it a go this year, and there's even a softer 'Damp January' for the cutting-back-but-not-quitting crowd. With non-alcoholic beers and mocktails better than ever, it's never been an easier month to skip the hangover.",
+      "say": "You doing Dry January this year? Feels like half the world gives it a shot now — and there's even a 'Damp January' for people who just want to cut back a bit. The zero-alcohol stuff has gotten pretty good too. You in, or is that a hard no in January?",
+      "watch": "▶ Worth a look",
+      "links": [
+        { "kind": "web", "text": "About 18% of UK drinkers plan to do Dry January in 2027 (Vinetur)", "url": "https://www.vinetur.com/en/20261217113505/18-of-uk-adults-who-drink-say-they-definitely-plan-to-do-dry-january-in-2027-survey-finds.html" },
+        { "kind": "web", "text": "Dry January — statistics & facts (Statista)", "url": "https://www.statista.com/topics/10427/dry-january" }
+      ]
+    }
+  ]
+}
